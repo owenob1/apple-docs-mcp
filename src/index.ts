@@ -109,22 +109,21 @@ export default class AppleDeveloperDocsMCPServer {
 
   public async searchAppleDocs(query: string, type: string = 'all') {
     try {
-      // 输入验证
       const queryValidation = validateInput(query, 'Search query');
       if (queryValidation) {
         return createToolErrorResponse(queryValidation, 'search_apple_docs');
       }
 
-      // 创建 Apple Developer Documentation 搜索 URL
       const searchUrl = `${APPLE_URLS.SEARCH}?q=${encodeURIComponent(query)}`;
 
       logger.info(`Searching Apple docs for: ${query}`);
 
-      // 获取搜索结果页面
-      const html = await httpClient.getText(searchUrl);
+      const data = await httpClient.postJson<{ results: any[] }>(APPLE_URLS.SEARCH_API, {
+        text: query,
+        targetResultLocale: 'en',
+      });
 
-      // 解析并返回搜索结果，传递type参数进行过滤
-      return parseSearchResults(html, query, searchUrl, type);
+      return parseSearchResults(data, query, searchUrl, type);
     } catch (error) {
       if (error && typeof error === 'object' && 'type' in error) {
         return createToolErrorResponse(error as any, 'search_apple_docs');

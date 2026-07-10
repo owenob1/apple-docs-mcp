@@ -381,6 +381,40 @@ class HttpClient {
   }
 
   /**
+   * POST JSON body and return JSON response with rate limiting, timeout, and retry logic
+   */
+  async postJson<T = unknown>(url: string, body: Record<string, unknown>, options: RequestOptions = {}): Promise<T> {
+    const {
+      timeout = REQUEST_CONFIG.TIMEOUT,
+      retries = REQUEST_CONFIG.MAX_RETRIES,
+      retryDelay = REQUEST_CONFIG.RETRY_DELAY,
+      headers = {},
+    } = options;
+
+    return this.executeWithQueue(async () => {
+      if (!globalRateLimiter.canMakeRequest()) {
+        throw new Error('Rate limit exceeded. Please try again later.');
+      }
+
+      const requestHeaders = await this.generateRequestHeaders(headers, 'application/json');
+
+      const response = await this.fetchWithRetry(url, {
+        method: 'POST',
+        headers: {
+          ...requestHeaders,
+          'Content-Type': 'application/json',
+          'Origin': 'https://developer.apple.com',
+          'Referer': 'https://developer.apple.com/search/',
+        },
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(timeout),
+      }, retries, retryDelay);
+
+      return await response.json() as T;
+    });
+  }
+
+  /**
    * Get text response with error handling
    */
   async getText(url: string, options: RequestOptions = {}): Promise<string> {

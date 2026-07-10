@@ -233,6 +233,7 @@ export const APPLE_URLS = {
   TECHNOLOGY_OVERVIEWS_INDEX_JSON: 'https://developer.apple.com/tutorials/data/index/technologyoverviews',
   SAMPLE_CODE_JSON: 'https://developer.apple.com/tutorials/data/documentation/SampleCode.json',
   SAMPLE_CODE_INDEX_JSON: 'https://developer.apple.com/tutorials/data/index/samplecode',
+  SEARCH_API: 'https://devintserv.msc.sbz.apple.com/api/v1/search',
 } as const;
 
 // WWDC URLs
