@@ -1,8 +1,9 @@
 {
   "id": "business-education",
   "name": "Business & Education",
-  "videoCount": 51,
+  "videoCount": 53,
   "years": [
+    "2026",
     "2025",
     "2024",
     "2023",
@@ -13,6 +14,34 @@
     "2017"
   ],
   "videos": [
+    {
+      "id": "206",
+      "year": "2026",
+      "title": "What’s new in managing Apple devices",
+      "topics": [
+        "Business & Education",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/206/",
+      "dataFile": "videos/2026-206.json"
+    },
+    {
+      "id": "230",
+      "year": "2026",
+      "title": "What’s new in assessment on macOS",
+      "topics": [
+        "Business & Education",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/230/",
+      "dataFile": "videos/2026-230.json"
+    },
     {
       "id": "203",
       "year": "2025",

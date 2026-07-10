@@ -1,7 +1,7 @@
 {
   "id": "spatial-computing",
   "name": "Spatial Computing",
-  "videoCount": 138,
+  "videoCount": 198,
   "years": [
     "2026",
     "2025",
@@ -39,6 +39,108 @@
       "dataFile": "videos/2026-111.json"
     },
     {
+      "id": "201",
+      "year": "2026",
+      "title": "Secure your apps with App Attest",
+      "topics": [
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/201/",
+      "dataFile": "videos/2026-201.json"
+    },
+    {
+      "id": "204",
+      "year": "2026",
+      "title": "What’s new in WebKit for Safari 27",
+      "topics": [
+        "Machine Learning & AI",
+        "Safari & Web",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/204/",
+      "dataFile": "videos/2026-204.json"
+    },
+    {
+      "id": "205",
+      "year": "2026",
+      "title": "Enhance your presence on the App Store",
+      "topics": [
+        "App Store, Distribution & Marketing",
+        "Audio & Video",
+        "Graphics & Games",
+        "Photos & Camera",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/205/",
+      "dataFile": "videos/2026-205.json"
+    },
+    {
+      "id": "206",
+      "year": "2026",
+      "title": "What’s new in managing Apple devices",
+      "topics": [
+        "Business & Education",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/206/",
+      "dataFile": "videos/2026-206.json"
+    },
+    {
+      "id": "207",
+      "year": "2026",
+      "title": "Deliver workout insights with HealthKit workout zones",
+      "topics": [
+        "Health & Fitness",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/207/",
+      "dataFile": "videos/2026-207.json"
+    },
+    {
+      "id": "212",
+      "year": "2026",
+      "title": "Rev up your CarPlay app",
+      "topics": [
+        "Audio & Video",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/212/",
+      "dataFile": "videos/2026-212.json"
+    },
+    {
+      "id": "215",
+      "year": "2026",
+      "title": "Get started with the HTML Model Element",
+      "topics": [
+        "Machine Learning & AI",
+        "Safari & Web",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/215/",
+      "dataFile": "videos/2026-215.json"
+    },
+    {
       "id": "216",
       "year": "2026",
       "title": "Create web extensions for Safari",
@@ -56,6 +158,48 @@
       "dataFile": "videos/2026-216.json"
     },
     {
+      "id": "219",
+      "year": "2026",
+      "title": "Enhance the accessibility of your reading app",
+      "topics": [
+        "Accessibility & Inclusion",
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/219/",
+      "dataFile": "videos/2026-219.json"
+    },
+    {
+      "id": "221",
+      "year": "2026",
+      "title": "Prepare your tvOS apps for Dynamic Type",
+      "topics": [
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/221/",
+      "dataFile": "videos/2026-221.json"
+    },
+    {
+      "id": "223",
+      "year": "2026",
+      "title": "Live Activities essentials",
+      "topics": [
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/223/",
+      "dataFile": "videos/2026-223.json"
+    },
+    {
       "id": "227",
       "year": "2026",
       "title": "Create UI prototypes using agents in Xcode",
@@ -71,6 +215,78 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2026/227/",
       "dataFile": "videos/2026-227.json"
+    },
+    {
+      "id": "230",
+      "year": "2026",
+      "title": "What’s new in assessment on macOS",
+      "topics": [
+        "Business & Education",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/230/",
+      "dataFile": "videos/2026-230.json"
+    },
+    {
+      "id": "232",
+      "year": "2026",
+      "title": "Run local agentic AI on the Mac using MLX",
+      "topics": [
+        "Machine Learning & AI",
+        "Privacy & Security",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/232/",
+      "dataFile": "videos/2026-232.json"
+    },
+    {
+      "id": "233",
+      "year": "2026",
+      "title": "Explore distributed inference and training with MLX",
+      "topics": [
+        "Machine Learning & AI",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/233/",
+      "dataFile": "videos/2026-233.json"
+    },
+    {
+      "id": "234",
+      "year": "2026",
+      "title": "Design immersive environments for visionOS apps and the spatial web",
+      "topics": [
+        "Design",
+        "Safari & Web",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/234/",
+      "dataFile": "videos/2026-234.json"
+    },
+    {
+      "id": "241",
+      "year": "2026",
+      "title": "What’s new in the Foundation Models framework",
+      "topics": [
+        "Spatial Computing",
+        "System Services"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/241/",
+      "dataFile": "videos/2026-241.json"
     },
     {
       "id": "242",
@@ -105,6 +321,19 @@
       "dataFile": "videos/2026-243.json"
     },
     {
+      "id": "246",
+      "year": "2026",
+      "title": "LLM search using Core Spotlight",
+      "topics": [
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/246/",
+      "dataFile": "videos/2026-246.json"
+    },
+    {
       "id": "251",
       "year": "2026",
       "title": "Communicate your brand identity on iOS",
@@ -116,6 +345,48 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2026/251/",
       "dataFile": "videos/2026-251.json"
+    },
+    {
+      "id": "252",
+      "year": "2026",
+      "title": "Design no-code games with Reality Composer Pro 3",
+      "topics": [
+        "Design",
+        "Graphics & Games",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/252/",
+      "dataFile": "videos/2026-252.json"
+    },
+    {
+      "id": "259",
+      "year": "2026",
+      "title": "Xcode, agents, and you",
+      "topics": [
+        "Developer Tools",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/259/",
+      "dataFile": "videos/2026-259.json"
+    },
+    {
+      "id": "260",
+      "year": "2026",
+      "title": "Get the most out of Device Hub",
+      "topics": [
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/260/",
+      "dataFile": "videos/2026-260.json"
     },
     {
       "id": "261",
@@ -134,6 +405,139 @@
       "dataFile": "videos/2026-261.json"
     },
     {
+      "id": "267",
+      "year": "2026",
+      "title": "Migrate to Swift Testing",
+      "topics": [
+        "Developer Tools",
+        "Swift",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/267/",
+      "dataFile": "videos/2026-267.json"
+    },
+    {
+      "id": "268",
+      "year": "2026",
+      "title": "Profile, fix, and verify: Improve app responsiveness with Instruments",
+      "topics": [
+        "Developer Tools",
+        "Spatial Computing",
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/268/",
+      "dataFile": "videos/2026-268.json"
+    },
+    {
+      "id": "274",
+      "year": "2026",
+      "title": "What’s new in SwiftData",
+      "topics": [
+        "Spatial Computing",
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/274/",
+      "dataFile": "videos/2026-274.json"
+    },
+    {
+      "id": "278",
+      "year": "2026",
+      "title": "Modernize your UIKit app",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/278/",
+      "dataFile": "videos/2026-278.json"
+    },
+    {
+      "id": "279",
+      "year": "2026",
+      "title": "Explore advances in RealityKit",
+      "topics": [
+        "Design",
+        "Graphics & Games",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/279/",
+      "dataFile": "videos/2026-279.json"
+    },
+    {
+      "id": "280",
+      "year": "2026",
+      "title": "Iterate your spatial scenes faster with Reality Composer Pro 3",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/280/",
+      "dataFile": "videos/2026-280.json"
+    },
+    {
+      "id": "281",
+      "year": "2026",
+      "title": "Extend Reality Composer Pro 3 functionality with Xcode",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Developer Tools",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/281/",
+      "dataFile": "videos/2026-281.json"
+    },
+    {
+      "id": "282",
+      "year": "2026",
+      "title": "Discover the Spatial Preview framework",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/282/",
+      "dataFile": "videos/2026-282.json"
+    },
+    {
+      "id": "283",
+      "year": "2026",
+      "title": "Explore enhancements to visionOS object tracking",
+      "topics": [
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/283/",
+      "dataFile": "videos/2026-283.json"
+    },
+    {
       "id": "284",
       "year": "2026",
       "title": "Collaborate on structured 3D models in visionOS",
@@ -145,6 +549,20 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2026/284/",
       "dataFile": "videos/2026-284.json"
+    },
+    {
+      "id": "286",
+      "year": "2026",
+      "title": "Use foveated streaming to bring immersive content to visionOS",
+      "topics": [
+        "Audio & Video",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/286/",
+      "dataFile": "videos/2026-286.json"
     },
     {
       "id": "287",
@@ -176,6 +594,34 @@
       "dataFile": "videos/2026-290.json"
     },
     {
+      "id": "292",
+      "year": "2026",
+      "title": "Design intuitive search experiences",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/292/",
+      "dataFile": "videos/2026-292.json"
+    },
+    {
+      "id": "298",
+      "year": "2026",
+      "title": "Meet the Evaluations framework",
+      "topics": [
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/298/",
+      "dataFile": "videos/2026-298.json"
+    },
+    {
       "id": "299",
       "year": "2026",
       "title": "Create robust evaluations for agentic apps",
@@ -189,6 +635,168 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2026/299/",
       "dataFile": "videos/2026-299.json"
+    },
+    {
+      "id": "304",
+      "year": "2026",
+      "title": "Implement high resolution photo capture",
+      "topics": [
+        "Audio & Video",
+        "Photos & Camera",
+        "Spatial Computing",
+        "System Services"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/304/",
+      "dataFile": "videos/2026-304.json"
+    },
+    {
+      "id": "305",
+      "year": "2026",
+      "title": "Enhance RAW image processing with Core Image",
+      "topics": [
+        "Photos & Camera",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/305/",
+      "dataFile": "videos/2026-305.json"
+    },
+    {
+      "id": "309",
+      "year": "2026",
+      "title": "Explore Retention Messaging in App Store Connect",
+      "topics": [
+        "App Store, Distribution & Marketing",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/309/",
+      "dataFile": "videos/2026-309.json"
+    },
+    {
+      "id": "314",
+      "year": "2026",
+      "title": "Learn CSS Grid Lanes",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Safari & Web",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/314/",
+      "dataFile": "videos/2026-314.json"
+    },
+    {
+      "id": "315",
+      "year": "2026",
+      "title": "Rediscover the HTML select element",
+      "topics": [
+        "Machine Learning & AI",
+        "Safari & Web",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/315/",
+      "dataFile": "videos/2026-315.json"
+    },
+    {
+      "id": "320",
+      "year": "2026",
+      "title": "Explore immersive website environments in visionOS",
+      "topics": [
+        "Safari & Web",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/320/",
+      "dataFile": "videos/2026-320.json"
+    },
+    {
+      "id": "324",
+      "year": "2026",
+      "title": "Meet Core AI",
+      "topics": [
+        "Machine Learning & AI",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/324/",
+      "dataFile": "videos/2026-324.json"
+    },
+    {
+      "id": "326",
+      "year": "2026",
+      "title": "Integrate on-device AI models into your app using Core AI",
+      "topics": [
+        "Machine Learning & AI",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/326/",
+      "dataFile": "videos/2026-326.json"
+    },
+    {
+      "id": "328",
+      "year": "2026",
+      "title": "Explore numerical computing in Swift with MLX",
+      "topics": [
+        "Machine Learning & AI",
+        "Spatial Computing",
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/328/",
+      "dataFile": "videos/2026-328.json"
+    },
+    {
+      "id": "330",
+      "year": "2026",
+      "title": "Optimize custom machine learning operations with Metal tensors",
+      "topics": [
+        "Graphics & Games",
+        "Machine Learning & AI",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/330/",
+      "dataFile": "videos/2026-330.json"
+    },
+    {
+      "id": "335",
+      "year": "2026",
+      "title": "Improve your prompts by hill-climbing with Evaluations",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/335/",
+      "dataFile": "videos/2026-335.json"
     },
     {
       "id": "338",
@@ -205,6 +813,36 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2026/338/",
       "dataFile": "videos/2026-338.json"
+    },
+    {
+      "id": "341",
+      "year": "2026",
+      "title": "Support the Center Stage front camera in your iOS app",
+      "topics": [
+        "Machine Learning & AI",
+        "Photos & Camera",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/341/",
+      "dataFile": "videos/2026-341.json"
+    },
+    {
+      "id": "343",
+      "year": "2026",
+      "title": "Explore advanced App Intents features for Siri and Apple Intelligence",
+      "topics": [
+        "App Services",
+        "Machine Learning & AI",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/343/",
+      "dataFile": "videos/2026-343.json"
     },
     {
       "id": "344",
@@ -236,6 +874,34 @@
       "dataFile": "videos/2026-356.json"
     },
     {
+      "id": "357",
+      "year": "2026",
+      "title": "Speedrun your game port with agentic coding",
+      "topics": [
+        "Graphics & Games",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/357/",
+      "dataFile": "videos/2026-357.json"
+    },
+    {
+      "id": "358",
+      "year": "2026",
+      "title": "Make your game great with touch",
+      "topics": [
+        "Graphics & Games",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/358/",
+      "dataFile": "videos/2026-358.json"
+    },
+    {
       "id": "359",
       "year": "2026",
       "title": "Build real-time neural rendering pipelines with Metal",
@@ -251,6 +917,208 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2026/359/",
       "dataFile": "videos/2026-359.json"
+    },
+    {
+      "id": "369",
+      "year": "2026",
+      "title": "Find your accessory with Bluetooth Channel Sounding",
+      "topics": [
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/369/",
+      "dataFile": "videos/2026-369.json"
+    },
+    {
+      "id": "372",
+      "year": "2026",
+      "title": "Unwrap PaperKit",
+      "topics": [
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/372/",
+      "dataFile": "videos/2026-372.json"
+    },
+    {
+      "id": "382",
+      "year": "2026",
+      "title": "Inside Apple Intelligence and Xcode: Special Presentation",
+      "topics": [
+        "Developer Tools",
+        "Machine Learning & AI",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/382/",
+      "dataFile": "videos/2026-382.json"
+    },
+    {
+      "id": "388",
+      "year": "2026",
+      "title": "Find and fix performance issues in your Metal games",
+      "topics": [
+        "Graphics & Games",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/388/",
+      "dataFile": "videos/2026-388.json"
+    },
+    {
+      "id": "393",
+      "year": "2026",
+      "title": "Supercharge your spatial workflows with Reality Composer Pro 3",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/393/",
+      "dataFile": "videos/2026-393.json"
+    },
+    {
+      "id": "397",
+      "year": "2026",
+      "title": "Dub Dub Daily: Day 2",
+      "topics": [
+        "Machine Learning & AI",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/397/",
+      "dataFile": "videos/2026-397.json"
+    },
+    {
+      "id": "399",
+      "year": "2026",
+      "title": "Dub Dub Daily: Day 4",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Developer Tools",
+        "Machine Learning & AI",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/399/",
+      "dataFile": "videos/2026-399.json"
+    },
+    {
+      "id": "8002",
+      "year": "2026",
+      "title": "SwiftUI for Beginners Group Lab",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Spatial Computing",
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/8002/",
+      "dataFile": "videos/2026-8002.json"
+    },
+    {
+      "id": "8004",
+      "year": "2026",
+      "title": "visionOS Group Lab",
+      "topics": [
+        "Design",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/8004/",
+      "dataFile": "videos/2026-8004.json"
+    },
+    {
+      "id": "8007",
+      "year": "2026",
+      "title": "Coding Intelligence for Beginners Group Lab",
+      "topics": [
+        "Machine Learning & AI",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/8007/",
+      "dataFile": "videos/2026-8007.json"
+    },
+    {
+      "id": "8012",
+      "year": "2026",
+      "title": "Icon Composer for Beginners Group Lab",
+      "topics": [
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/8012/",
+      "dataFile": "videos/2026-8012.json"
+    },
+    {
+      "id": "8015",
+      "year": "2026",
+      "title": "Safari and Web Technologies Group Lab",
+      "topics": [
+        "Safari & Web",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/8015/",
+      "dataFile": "videos/2026-8015.json"
+    },
+    {
+      "id": "8016",
+      "year": "2026",
+      "title": "Machine Learning & AI Group Lab",
+      "topics": [
+        "Design",
+        "Machine Learning & AI",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/8016/",
+      "dataFile": "videos/2026-8016.json"
+    },
+    {
+      "id": "8121",
+      "year": "2026",
+      "title": "Coding Intelligence, Machine Learning & AI Group Lab",
+      "topics": [
+        "Design",
+        "Machine Learning & AI",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/8121/",
+      "dataFile": "videos/2026-8121.json"
     },
     {
       "id": "223",

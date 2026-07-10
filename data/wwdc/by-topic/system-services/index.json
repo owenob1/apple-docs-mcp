@@ -1,7 +1,7 @@
 {
   "id": "system-services",
   "name": "System Services",
-  "videoCount": 123,
+  "videoCount": 128,
   "years": [
     "2026",
     "2025",
@@ -17,6 +17,34 @@
     "2015"
   ],
   "videos": [
+    {
+      "id": "237",
+      "year": "2026",
+      "title": "What’s new in image understanding",
+      "topics": [
+        "Photos & Camera",
+        "System Services"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/237/",
+      "dataFile": "videos/2026-237.json"
+    },
+    {
+      "id": "241",
+      "year": "2026",
+      "title": "What’s new in the Foundation Models framework",
+      "topics": [
+        "Spatial Computing",
+        "System Services"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/241/",
+      "dataFile": "videos/2026-241.json"
+    },
     {
       "id": "242",
       "year": "2026",
@@ -48,6 +76,36 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2026/243/",
       "dataFile": "videos/2026-243.json"
+    },
+    {
+      "id": "277",
+      "year": "2026",
+      "title": "WidgetKit foundations",
+      "topics": [
+        "App Services",
+        "System Services"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/277/",
+      "dataFile": "videos/2026-277.json"
+    },
+    {
+      "id": "304",
+      "year": "2026",
+      "title": "Implement high resolution photo capture",
+      "topics": [
+        "Audio & Video",
+        "Photos & Camera",
+        "Spatial Computing",
+        "System Services"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/304/",
+      "dataFile": "videos/2026-304.json"
     },
     {
       "id": "319",
@@ -93,6 +151,20 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2026/339/",
       "dataFile": "videos/2026-339.json"
+    },
+    {
+      "id": "378",
+      "year": "2026",
+      "title": "Unlock in-game content with StoreKit and Background Assets",
+      "topics": [
+        "Graphics & Games",
+        "System Services"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/378/",
+      "dataFile": "videos/2026-378.json"
     },
     {
       "id": "216",

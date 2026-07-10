@@ -1,8 +1,9 @@
 {
   "id": "health-fitness",
   "name": "Health & Fitness",
-  "videoCount": 42,
+  "videoCount": 43,
   "years": [
+    "2026",
     "2025",
     "2024",
     "2023",
@@ -13,6 +14,20 @@
     "2015"
   ],
   "videos": [
+    {
+      "id": "207",
+      "year": "2026",
+      "title": "Deliver workout insights with HealthKit workout zones",
+      "topics": [
+        "Health & Fitness",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/207/",
+      "dataFile": "videos/2026-207.json"
+    },
     {
       "id": "321",
       "year": "2025",

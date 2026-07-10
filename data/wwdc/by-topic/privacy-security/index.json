@@ -1,7 +1,7 @@
 {
   "id": "privacy-security",
   "name": "Privacy & Security",
-  "videoCount": 71,
+  "videoCount": 74,
   "years": [
     "2026",
     "2025",
@@ -15,6 +15,21 @@
     "2015"
   ],
   "videos": [
+    {
+      "id": "232",
+      "year": "2026",
+      "title": "Run local agentic AI on the Mac using MLX",
+      "topics": [
+        "Machine Learning & AI",
+        "Privacy & Security",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/232/",
+      "dataFile": "videos/2026-232.json"
+    },
     {
       "id": "319",
       "year": "2026",
@@ -30,6 +45,33 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2026/319/",
       "dataFile": "videos/2026-319.json"
+    },
+    {
+      "id": "379",
+      "year": "2026",
+      "title": "Meet Trust Insights",
+      "topics": [
+        "Privacy & Security"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/379/",
+      "dataFile": "videos/2026-379.json"
+    },
+    {
+      "id": "8009",
+      "year": "2026",
+      "title": "Privacy and Security Group Lab",
+      "topics": [
+        "Design",
+        "Privacy & Security"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/8009/",
+      "dataFile": "videos/2026-8009.json"
     },
     {
       "id": "228",

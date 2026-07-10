@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "lastUpdated": "2026-07-10T06:37:30.907Z",
-  "totalVideos": 1299,
+  "lastUpdated": "2026-07-10T07:25:51.909Z",
+  "totalVideos": 1404,
   "topics": [
     {
       "id": "accessibility-inclusion",
@@ -116,25 +116,25 @@
   ],
   "statistics": {
     "byTopic": {
-      "design": 159,
-      "audio-video": 125,
-      "developer-tools": 204,
-      "graphics-games": 146,
+      "design": 197,
+      "audio-video": 132,
+      "developer-tools": 214,
+      "graphics-games": 154,
       "maps-location": 11,
-      "safari-web": 43,
-      "swiftui-ui-frameworks": 136,
-      "privacy-security": 46,
-      "health-fitness": 20,
-      "system-services": 84,
-      "swift": 57,
-      "photos-camera": 34,
-      "app-services": 175,
-      "accessibility-inclusion": 57,
-      "business-education": 51,
-      "app-store-distribution-marketing": 75,
-      "essentials": 174,
-      "machine-learning-ai": 69,
-      "spatial-computing": 49
+      "safari-web": 50,
+      "swiftui-ui-frameworks": 156,
+      "privacy-security": 49,
+      "health-fitness": 21,
+      "system-services": 89,
+      "swift": 73,
+      "photos-camera": 40,
+      "app-services": 179,
+      "accessibility-inclusion": 60,
+      "business-education": 53,
+      "app-store-distribution-marketing": 78,
+      "essentials": 180,
+      "spatial-computing": 109,
+      "machine-learning-ai": 69
     },
     "byYear": {
       "2014": 6,
@@ -149,10 +149,10 @@
       "2023": 181,
       "2024": 123,
       "2025": 122,
-      "2026": 33
+      "2026": 138
     },
     "videosWithCode": 626,
-    "videosWithTranscript": 1299,
-    "videosWithResources": 1299
+    "videosWithTranscript": 1404,
+    "videosWithResources": 1404
   }
 }

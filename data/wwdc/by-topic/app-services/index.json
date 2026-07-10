@@ -1,7 +1,7 @@
 {
   "id": "app-services",
   "name": "App Services",
-  "videoCount": 175,
+  "videoCount": 179,
   "years": [
     "2026",
     "2025",
@@ -47,6 +47,49 @@
       "dataFile": "videos/2026-240.json"
     },
     {
+      "id": "277",
+      "year": "2026",
+      "title": "WidgetKit foundations",
+      "topics": [
+        "App Services",
+        "System Services"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/277/",
+      "dataFile": "videos/2026-277.json"
+    },
+    {
+      "id": "295",
+      "year": "2026",
+      "title": "Validate your App Intents adoption with AppIntentsTesting",
+      "topics": [
+        "App Services",
+        "Developer Tools"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/295/",
+      "dataFile": "videos/2026-295.json"
+    },
+    {
+      "id": "343",
+      "year": "2026",
+      "title": "Explore advanced App Intents features for Siri and Apple Intelligence",
+      "topics": [
+        "App Services",
+        "Machine Learning & AI",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/343/",
+      "dataFile": "videos/2026-343.json"
+    },
+    {
       "id": "344",
       "year": "2026",
       "title": "Code-along: Make your app available to Siri",
@@ -61,6 +104,19 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2026/344/",
       "dataFile": "videos/2026-344.json"
+    },
+    {
+      "id": "345",
+      "year": "2026",
+      "title": "Discover new capabilities in the App Intents framework",
+      "topics": [
+        "App Services"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/345/",
+      "dataFile": "videos/2026-345.json"
     },
     {
       "id": "201",

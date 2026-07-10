@@ -2,96 +2,115 @@
   {
     "id": "accessibility-inclusion",
     "name": "Accessibility & Inclusion",
-    "url": "https://developer.apple.com/videos/accessibility-inclusion/"
+    "url": "https://developer.apple.com/videos/accessibility-inclusion/",
+    "videoCount": 0
+  },
+  {
+    "id": "ai-machine-learning",
+    "name": "AI & Machine Learning",
+    "url": "https://developer.apple.com/videos/ai-machine-learning/",
+    "videoCount": 0
   },
   {
     "id": "app-services",
     "name": "App Services",
-    "url": "https://developer.apple.com/videos/app-services/"
+    "url": "https://developer.apple.com/videos/app-services/",
+    "videoCount": 0
   },
   {
     "id": "app-store-distribution-marketing",
     "name": "App Store, Distribution & Marketing",
-    "url": "https://developer.apple.com/videos/app-store-distribution-marketing/"
+    "url": "https://developer.apple.com/videos/app-store-distribution-marketing/",
+    "videoCount": 0
   },
   {
     "id": "audio-video",
     "name": "Audio & Video",
-    "url": "https://developer.apple.com/videos/audio-video/"
+    "url": "https://developer.apple.com/videos/audio-video/",
+    "videoCount": 0
   },
   {
     "id": "business-education",
     "name": "Business & Education",
-    "url": "https://developer.apple.com/videos/business-education/"
+    "url": "https://developer.apple.com/videos/business-education/",
+    "videoCount": 0
   },
   {
     "id": "design",
     "name": "Design",
-    "url": "https://developer.apple.com/videos/design/"
+    "url": "https://developer.apple.com/videos/design/",
+    "videoCount": 0
   },
   {
     "id": "developer-tools",
     "name": "Developer Tools",
-    "url": "https://developer.apple.com/videos/developer-tools/"
+    "url": "https://developer.apple.com/videos/developer-tools/",
+    "videoCount": 0
   },
   {
     "id": "essentials",
     "name": "Essentials",
-    "url": "https://developer.apple.com/videos/essentials/"
+    "url": "https://developer.apple.com/videos/essentials/",
+    "videoCount": 0
   },
   {
     "id": "graphics-games",
     "name": "Graphics & Games",
-    "url": "https://developer.apple.com/videos/graphics-games/"
+    "url": "https://developer.apple.com/videos/graphics-games/",
+    "videoCount": 0
   },
   {
     "id": "health-fitness",
     "name": "Health & Fitness",
-    "url": "https://developer.apple.com/videos/health-fitness/"
+    "url": "https://developer.apple.com/videos/health-fitness/",
+    "videoCount": 0
   },
   {
     "id": "maps-location",
     "name": "Maps & Location",
-    "url": "https://developer.apple.com/videos/maps-location/"
-  },
-  {
-    "id": "machine-learning-ai",
-    "name": "Machine Learning & AI",
-    "url": "https://developer.apple.com/videos/machine-learning-ai/"
+    "url": "https://developer.apple.com/videos/maps-location/",
+    "videoCount": 0
   },
   {
     "id": "photos-camera",
     "name": "Photos & Camera",
-    "url": "https://developer.apple.com/videos/photos-camera/"
+    "url": "https://developer.apple.com/videos/photos-camera/",
+    "videoCount": 0
   },
   {
     "id": "privacy-security",
     "name": "Privacy & Security",
-    "url": "https://developer.apple.com/videos/privacy-security/"
+    "url": "https://developer.apple.com/videos/privacy-security/",
+    "videoCount": 0
   },
   {
     "id": "safari-web",
     "name": "Safari & Web",
-    "url": "https://developer.apple.com/videos/safari-web/"
+    "url": "https://developer.apple.com/videos/safari-web/",
+    "videoCount": 0
   },
   {
     "id": "spatial-computing",
     "name": "Spatial Computing",
-    "url": "https://developer.apple.com/videos/spatial-computing/"
+    "url": "https://developer.apple.com/videos/spatial-computing/",
+    "videoCount": 0
   },
   {
     "id": "swift",
     "name": "Swift",
-    "url": "https://developer.apple.com/videos/swift/"
+    "url": "https://developer.apple.com/videos/swift/",
+    "videoCount": 0
   },
   {
     "id": "swiftui-ui-frameworks",
     "name": "SwiftUI & UI Frameworks",
-    "url": "https://developer.apple.com/videos/swiftui-ui-frameworks/"
+    "url": "https://developer.apple.com/videos/swiftui-ui-frameworks/",
+    "videoCount": 0
   },
   {
     "id": "system-services",
     "name": "System Services",
-    "url": "https://developer.apple.com/videos/system-services/"
+    "url": "https://developer.apple.com/videos/system-services/",
+    "videoCount": 0
   }
 ]

@@ -1,7 +1,7 @@
 {
   "id": "graphics-games",
   "name": "Graphics & Games",
-  "videoCount": 160,
+  "videoCount": 168,
   "years": [
     "2026",
     "2025",
@@ -32,6 +32,38 @@
       "dataFile": "videos/2026-122.json"
     },
     {
+      "id": "205",
+      "year": "2026",
+      "title": "Enhance your presence on the App Store",
+      "topics": [
+        "App Store, Distribution & Marketing",
+        "Audio & Video",
+        "Graphics & Games",
+        "Photos & Camera",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/205/",
+      "dataFile": "videos/2026-205.json"
+    },
+    {
+      "id": "252",
+      "year": "2026",
+      "title": "Design no-code games with Reality Composer Pro 3",
+      "topics": [
+        "Design",
+        "Graphics & Games",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/252/",
+      "dataFile": "videos/2026-252.json"
+    },
+    {
       "id": "271",
       "year": "2026",
       "title": "Code-along: Build powerful drag and drop in SwiftUI",
@@ -47,6 +79,21 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2026/271/",
       "dataFile": "videos/2026-271.json"
+    },
+    {
+      "id": "279",
+      "year": "2026",
+      "title": "Explore advances in RealityKit",
+      "topics": [
+        "Design",
+        "Graphics & Games",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/279/",
+      "dataFile": "videos/2026-279.json"
     },
     {
       "id": "287",
@@ -81,6 +128,49 @@
       "dataFile": "videos/2026-322.json"
     },
     {
+      "id": "330",
+      "year": "2026",
+      "title": "Optimize custom machine learning operations with Metal tensors",
+      "topics": [
+        "Graphics & Games",
+        "Machine Learning & AI",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/330/",
+      "dataFile": "videos/2026-330.json"
+    },
+    {
+      "id": "357",
+      "year": "2026",
+      "title": "Speedrun your game port with agentic coding",
+      "topics": [
+        "Graphics & Games",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/357/",
+      "dataFile": "videos/2026-357.json"
+    },
+    {
+      "id": "358",
+      "year": "2026",
+      "title": "Make your game great with touch",
+      "topics": [
+        "Graphics & Games",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/358/",
+      "dataFile": "videos/2026-358.json"
+    },
+    {
       "id": "359",
       "year": "2026",
       "title": "Build real-time neural rendering pipelines with Metal",
@@ -96,6 +186,34 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2026/359/",
       "dataFile": "videos/2026-359.json"
+    },
+    {
+      "id": "378",
+      "year": "2026",
+      "title": "Unlock in-game content with StoreKit and Background Assets",
+      "topics": [
+        "Graphics & Games",
+        "System Services"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/378/",
+      "dataFile": "videos/2026-378.json"
+    },
+    {
+      "id": "388",
+      "year": "2026",
+      "title": "Find and fix performance issues in your Metal games",
+      "topics": [
+        "Graphics & Games",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/388/",
+      "dataFile": "videos/2026-388.json"
     },
     {
       "id": "205",

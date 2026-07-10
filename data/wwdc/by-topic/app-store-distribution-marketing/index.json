@@ -1,8 +1,9 @@
 {
   "id": "app-store-distribution-marketing",
   "name": "App Store, Distribution & Marketing",
-  "videoCount": 75,
+  "videoCount": 78,
   "years": [
+    "2026",
     "2025",
     "2024",
     "2023",
@@ -13,6 +14,51 @@
     "2017"
   ],
   "videos": [
+    {
+      "id": "205",
+      "year": "2026",
+      "title": "Enhance your presence on the App Store",
+      "topics": [
+        "App Store, Distribution & Marketing",
+        "Audio & Video",
+        "Graphics & Games",
+        "Photos & Camera",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/205/",
+      "dataFile": "videos/2026-205.json"
+    },
+    {
+      "id": "309",
+      "year": "2026",
+      "title": "Explore Retention Messaging in App Store Connect",
+      "topics": [
+        "App Store, Distribution & Marketing",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/309/",
+      "dataFile": "videos/2026-309.json"
+    },
+    {
+      "id": "8010",
+      "year": "2026",
+      "title": "App Store Connect Group Lab",
+      "topics": [
+        "App Store, Distribution & Marketing",
+        "Design"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/8010/",
+      "dataFile": "videos/2026-8010.json"
+    },
     {
       "id": "221",
       "year": "2025",

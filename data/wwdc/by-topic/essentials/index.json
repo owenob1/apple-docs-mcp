@@ -1,7 +1,7 @@
 {
   "id": "essentials",
   "name": "Essentials",
-  "videoCount": 174,
+  "videoCount": 180,
   "years": [
     "2026",
     "2025",
@@ -40,6 +40,45 @@
       "dataFile": "videos/2026-112.json"
     },
     {
+      "id": "203",
+      "year": "2026",
+      "title": "Read between the strokes with PencilKit",
+      "topics": [
+        "Essentials"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/203/",
+      "dataFile": "videos/2026-203.json"
+    },
+    {
+      "id": "210",
+      "year": "2026",
+      "title": "What’s new in Apple In-App Purchase",
+      "topics": [
+        "Essentials"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/210/",
+      "dataFile": "videos/2026-210.json"
+    },
+    {
+      "id": "224",
+      "year": "2026",
+      "title": "Expand the capabilities of your Virtualization app",
+      "topics": [
+        "Essentials"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/224/",
+      "dataFile": "videos/2026-224.json"
+    },
+    {
       "id": "226",
       "year": "2026",
       "title": "Create live communication experiences",
@@ -51,6 +90,45 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2026/226/",
       "dataFile": "videos/2026-226.json"
+    },
+    {
+      "id": "254",
+      "year": "2026",
+      "title": "Integrate MusicKit into your app",
+      "topics": [
+        "Essentials"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/254/",
+      "dataFile": "videos/2026-254.json"
+    },
+    {
+      "id": "347",
+      "year": "2026",
+      "title": "Secure your app: mitigate risks to agentic features",
+      "topics": [
+        "Essentials"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/347/",
+      "dataFile": "videos/2026-347.json"
+    },
+    {
+      "id": "391",
+      "year": "2026",
+      "title": "Offer subscriptions to groups and organizations",
+      "topics": [
+        "Essentials"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/391/",
+      "dataFile": "videos/2026-391.json"
     },
     {
       "id": "394",

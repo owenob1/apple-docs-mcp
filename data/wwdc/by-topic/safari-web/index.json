@@ -1,7 +1,7 @@
 {
   "id": "safari-web",
   "name": "Safari & Web",
-  "videoCount": 68,
+  "videoCount": 75,
   "years": [
     "2026",
     "2025",
@@ -14,6 +14,36 @@
     "2015"
   ],
   "videos": [
+    {
+      "id": "204",
+      "year": "2026",
+      "title": "What’s new in WebKit for Safari 27",
+      "topics": [
+        "Machine Learning & AI",
+        "Safari & Web",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/204/",
+      "dataFile": "videos/2026-204.json"
+    },
+    {
+      "id": "215",
+      "year": "2026",
+      "title": "Get started with the HTML Model Element",
+      "topics": [
+        "Machine Learning & AI",
+        "Safari & Web",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/215/",
+      "dataFile": "videos/2026-215.json"
+    },
     {
       "id": "216",
       "year": "2026",
@@ -30,6 +60,80 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2026/216/",
       "dataFile": "videos/2026-216.json"
+    },
+    {
+      "id": "234",
+      "year": "2026",
+      "title": "Design immersive environments for visionOS apps and the spatial web",
+      "topics": [
+        "Design",
+        "Safari & Web",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/234/",
+      "dataFile": "videos/2026-234.json"
+    },
+    {
+      "id": "314",
+      "year": "2026",
+      "title": "Learn CSS Grid Lanes",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Safari & Web",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/314/",
+      "dataFile": "videos/2026-314.json"
+    },
+    {
+      "id": "315",
+      "year": "2026",
+      "title": "Rediscover the HTML select element",
+      "topics": [
+        "Machine Learning & AI",
+        "Safari & Web",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/315/",
+      "dataFile": "videos/2026-315.json"
+    },
+    {
+      "id": "320",
+      "year": "2026",
+      "title": "Explore immersive website environments in visionOS",
+      "topics": [
+        "Safari & Web",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/320/",
+      "dataFile": "videos/2026-320.json"
+    },
+    {
+      "id": "8015",
+      "year": "2026",
+      "title": "Safari and Web Technologies Group Lab",
+      "topics": [
+        "Safari & Web",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/8015/",
+      "dataFile": "videos/2026-8015.json"
     },
     {
       "id": "231",

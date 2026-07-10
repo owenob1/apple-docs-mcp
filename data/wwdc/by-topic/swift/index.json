@@ -1,7 +1,7 @@
 {
   "id": "swift",
   "name": "Swift",
-  "videoCount": 122,
+  "videoCount": 138,
   "years": [
     "2026",
     "2025",
@@ -16,6 +16,19 @@
   ],
   "videos": [
     {
+      "id": "262",
+      "year": "2026",
+      "title": "What’s new in Swift",
+      "topics": [
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/262/",
+      "dataFile": "videos/2026-262.json"
+    },
+    {
       "id": "265",
       "year": "2026",
       "title": "Build real-time apps and services with gRPC and Swift",
@@ -29,6 +42,51 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2026/265/",
       "dataFile": "videos/2026-265.json"
+    },
+    {
+      "id": "267",
+      "year": "2026",
+      "title": "Migrate to Swift Testing",
+      "topics": [
+        "Developer Tools",
+        "Swift",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/267/",
+      "dataFile": "videos/2026-267.json"
+    },
+    {
+      "id": "268",
+      "year": "2026",
+      "title": "Profile, fix, and verify: Improve app responsiveness with Instruments",
+      "topics": [
+        "Developer Tools",
+        "Spatial Computing",
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/268/",
+      "dataFile": "videos/2026-268.json"
+    },
+    {
+      "id": "269",
+      "year": "2026",
+      "title": "What’s new in SwiftUI",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/269/",
+      "dataFile": "videos/2026-269.json"
     },
     {
       "id": "271",
@@ -48,6 +106,35 @@
       "dataFile": "videos/2026-271.json"
     },
     {
+      "id": "272",
+      "year": "2026",
+      "title": "Use SwiftUI with AppKit and UIKit",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/272/",
+      "dataFile": "videos/2026-272.json"
+    },
+    {
+      "id": "274",
+      "year": "2026",
+      "title": "What’s new in SwiftData",
+      "topics": [
+        "Spatial Computing",
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/274/",
+      "dataFile": "videos/2026-274.json"
+    },
+    {
       "id": "275",
       "year": "2026",
       "title": "Code-along: Add persistence with SwiftData",
@@ -60,6 +147,48 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2026/275/",
       "dataFile": "videos/2026-275.json"
+    },
+    {
+      "id": "285",
+      "year": "2026",
+      "title": "Discover USDKit and what’s new in OpenUSD",
+      "topics": [
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/285/",
+      "dataFile": "videos/2026-285.json"
+    },
+    {
+      "id": "312",
+      "year": "2026",
+      "title": "Meet the Now Playing framework",
+      "topics": [
+        "Audio & Video",
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/312/",
+      "dataFile": "videos/2026-312.json"
+    },
+    {
+      "id": "321",
+      "year": "2026",
+      "title": "Dive into lazy stacks and scrolling with SwiftUI",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/321/",
+      "dataFile": "videos/2026-321.json"
     },
     {
       "id": "322",
@@ -76,6 +205,109 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2026/322/",
       "dataFile": "videos/2026-322.json"
+    },
+    {
+      "id": "328",
+      "year": "2026",
+      "title": "Explore numerical computing in Swift with MLX",
+      "topics": [
+        "Machine Learning & AI",
+        "Spatial Computing",
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/328/",
+      "dataFile": "videos/2026-328.json"
+    },
+    {
+      "id": "400",
+      "year": "2026",
+      "title": "Dub Dub Daily: Day 5",
+      "topics": [
+        "Machine Learning & AI",
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/400/",
+      "dataFile": "videos/2026-400.json"
+    },
+    {
+      "id": "8001",
+      "year": "2026",
+      "title": "Swift Group Lab",
+      "topics": [
+        "Design",
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/8001/",
+      "dataFile": "videos/2026-8001.json"
+    },
+    {
+      "id": "8002",
+      "year": "2026",
+      "title": "SwiftUI for Beginners Group Lab",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Spatial Computing",
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/8002/",
+      "dataFile": "videos/2026-8002.json"
+    },
+    {
+      "id": "8006",
+      "year": "2026",
+      "title": "SwiftUI Group Lab",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/8006/",
+      "dataFile": "videos/2026-8006.json"
+    },
+    {
+      "id": "8017",
+      "year": "2026",
+      "title": "SwiftData Group Lab",
+      "topics": [
+        "Design",
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/8017/",
+      "dataFile": "videos/2026-8017.json"
+    },
+    {
+      "id": "8120",
+      "year": "2026",
+      "title": "SwiftUI Group Lab",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/8120/",
+      "dataFile": "videos/2026-8120.json"
     },
     {
       "id": "245",

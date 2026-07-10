@@ -1,7 +1,7 @@
 {
   "id": "photos-camera",
   "name": "Photos & Camera",
-  "videoCount": 58,
+  "videoCount": 64,
   "years": [
     "2026",
     "2025",
@@ -29,6 +29,37 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2026/121/",
       "dataFile": "videos/2026-121.json"
+    },
+    {
+      "id": "205",
+      "year": "2026",
+      "title": "Enhance your presence on the App Store",
+      "topics": [
+        "App Store, Distribution & Marketing",
+        "Audio & Video",
+        "Graphics & Games",
+        "Photos & Camera",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/205/",
+      "dataFile": "videos/2026-205.json"
+    },
+    {
+      "id": "237",
+      "year": "2026",
+      "title": "What’s new in image understanding",
+      "topics": [
+        "Photos & Camera",
+        "System Services"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/237/",
+      "dataFile": "videos/2026-237.json"
     },
     {
       "id": "297",
@@ -60,6 +91,51 @@
       "dataFile": "videos/2026-303.json"
     },
     {
+      "id": "304",
+      "year": "2026",
+      "title": "Implement high resolution photo capture",
+      "topics": [
+        "Audio & Video",
+        "Photos & Camera",
+        "Spatial Computing",
+        "System Services"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/304/",
+      "dataFile": "videos/2026-304.json"
+    },
+    {
+      "id": "305",
+      "year": "2026",
+      "title": "Enhance RAW image processing with Core Image",
+      "topics": [
+        "Photos & Camera",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/305/",
+      "dataFile": "videos/2026-305.json"
+    },
+    {
+      "id": "341",
+      "year": "2026",
+      "title": "Support the Center Stage front camera in your iOS app",
+      "topics": [
+        "Machine Learning & AI",
+        "Photos & Camera",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/341/",
+      "dataFile": "videos/2026-341.json"
+    },
+    {
       "id": "375",
       "year": "2026",
       "title": "Create high-quality images using Image Playground",
@@ -71,6 +147,20 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2026/375/",
       "dataFile": "videos/2026-375.json"
+    },
+    {
+      "id": "8018",
+      "year": "2026",
+      "title": "Camera and Photo Technologies Group Lab",
+      "topics": [
+        "Design",
+        "Photos & Camera"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/8018/",
+      "dataFile": "videos/2026-8018.json"
     },
     {
       "id": "251",

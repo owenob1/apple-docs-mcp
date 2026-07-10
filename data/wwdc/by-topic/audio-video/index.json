@@ -1,7 +1,7 @@
 {
   "id": "audio-video",
   "name": "Audio & Video",
-  "videoCount": 125,
+  "videoCount": 132,
   "years": [
     "2026",
     "2025",
@@ -16,6 +16,107 @@
     "2014"
   ],
   "videos": [
+    {
+      "id": "205",
+      "year": "2026",
+      "title": "Enhance your presence on the App Store",
+      "topics": [
+        "App Store, Distribution & Marketing",
+        "Audio & Video",
+        "Graphics & Games",
+        "Photos & Camera",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/205/",
+      "dataFile": "videos/2026-205.json"
+    },
+    {
+      "id": "212",
+      "year": "2026",
+      "title": "Rev up your CarPlay app",
+      "topics": [
+        "Audio & Video",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/212/",
+      "dataFile": "videos/2026-212.json"
+    },
+    {
+      "id": "253",
+      "year": "2026",
+      "title": "Meet the Music Understanding framework",
+      "topics": [
+        "Audio & Video"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/253/",
+      "dataFile": "videos/2026-253.json"
+    },
+    {
+      "id": "256",
+      "year": "2026",
+      "title": "Discover generated subtitles and subtitle styles",
+      "topics": [
+        "Audio & Video"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/256/",
+      "dataFile": "videos/2026-256.json"
+    },
+    {
+      "id": "286",
+      "year": "2026",
+      "title": "Use foveated streaming to bring immersive content to visionOS",
+      "topics": [
+        "Audio & Video",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/286/",
+      "dataFile": "videos/2026-286.json"
+    },
+    {
+      "id": "304",
+      "year": "2026",
+      "title": "Implement high resolution photo capture",
+      "topics": [
+        "Audio & Video",
+        "Photos & Camera",
+        "Spatial Computing",
+        "System Services"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/304/",
+      "dataFile": "videos/2026-304.json"
+    },
+    {
+      "id": "312",
+      "year": "2026",
+      "title": "Meet the Now Playing framework",
+      "topics": [
+        "Audio & Video",
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/312/",
+      "dataFile": "videos/2026-312.json"
+    },
     {
       "id": "338",
       "year": "2026",

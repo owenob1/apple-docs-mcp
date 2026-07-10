@@ -1,0 +1,150 @@
+{
+  "id": "382",
+  "year": "2026",
+  "url": "https://developer.apple.com/videos/play/wwdc2026/382/",
+  "title": "Inside Apple Intelligence and Xcode: Special Presentation",
+  "speakers": [],
+  "duration": "",
+  "topics": [
+    "Developer Tools",
+    "Machine Learning & AI",
+    "Spatial Computing"
+  ],
+  "hasTranscript": true,
+  "hasCode": false,
+  "transcript": {
+    "fullText": "",
+    "segments": []
+  },
+  "resources": {
+    "resourceLinks": [
+      {
+        "title": "Design",
+        "url": "https://developer.apple.com/design/"
+      },
+      {
+        "title": "Accessibility",
+        "url": "https://developer.apple.com/documentation/accessibility"
+      },
+      {
+        "title": "App Intents",
+        "url": "https://developer.apple.com/documentation/appintents"
+      },
+      {
+        "title": "Developer Forums",
+        "url": "https://developer.apple.com/forums/"
+      },
+      {
+        "title": "Apple Design Awards",
+        "url": "https://developer.apple.com/design/awards/"
+      },
+      {
+        "title": "Documentation",
+        "url": "https://developer.apple.com/documentation/"
+      },
+      {
+        "title": "Technology Overviews",
+        "url": "https://developer.apple.com/documentation/TechnologyOverviews"
+      },
+      {
+        "title": "Sample Code",
+        "url": "https://developer.apple.com/documentation/SampleCode"
+      },
+      {
+        "title": "Human Interface Guidelines",
+        "url": "https://developer.apple.com/design/human-interface-guidelines/"
+      },
+      {
+        "title": "Featured Updates",
+        "url": "https://developer.apple.com/documentation/Updates"
+      },
+      {
+        "title": "iOS",
+        "url": "https://developer.apple.com/documentation/ios-ipados-release-notes"
+      },
+      {
+        "title": "macOS",
+        "url": "https://developer.apple.com/documentation/macos-release-notes"
+      },
+      {
+        "title": "watchOS",
+        "url": "https://developer.apple.com/documentation/watchos-release-notes"
+      },
+      {
+        "title": "visionOS",
+        "url": "https://developer.apple.com/documentation/visionos-release-notes/"
+      },
+      {
+        "title": "tvOS",
+        "url": "https://developer.apple.com/documentation/tvos-release-notes"
+      },
+      {
+        "title": "Xcode",
+        "url": "https://developer.apple.com/documentation/Updates/xcode"
+      },
+      {
+        "title": "Design Resources",
+        "url": "https://developer.apple.com/design/resources/"
+      },
+      {
+        "title": "Sample Code",
+        "url": "https://developer.apple.com/documentation/samplecode/"
+      },
+      {
+        "title": "Design",
+        "url": "https://developer.apple.com/videos/design/"
+      },
+      {
+        "title": "Accessibility",
+        "url": "https://developer.apple.com/documentation/accessibility/"
+      },
+      {
+        "title": "Sample Code",
+        "url": "https://developer.apple.com/documentation/samplecode"
+      },
+      {
+        "title": "Documentation Archive",
+        "url": "https://developer.apple.com/library/archive/navigation/"
+      }
+    ]
+  },
+  "relatedVideos": [
+    {
+      "id": "343",
+      "year": "2026",
+      "title": "Explore advanced App Intents features for Siri and Apple Intelligence",
+      "url": "https://developer.apple.com/videos/play/wwdc2026/343"
+    },
+    {
+      "id": "324",
+      "year": "2026",
+      "title": "Meet Core AI",
+      "url": "https://developer.apple.com/videos/play/wwdc2026/324"
+    },
+    {
+      "id": "298",
+      "year": "2026",
+      "title": "Meet the Evaluations framework",
+      "url": "https://developer.apple.com/videos/play/wwdc2026/298"
+    },
+    {
+      "id": "232",
+      "year": "2026",
+      "title": "Run local agentic AI on the Mac using MLX",
+      "url": "https://developer.apple.com/videos/play/wwdc2026/232"
+    },
+    {
+      "id": "241",
+      "year": "2026",
+      "title": "What’s new in the Foundation Models framework",
+      "url": "https://developer.apple.com/videos/play/wwdc2026/241"
+    },
+    {
+      "id": "259",
+      "year": "2026",
+      "title": "Xcode, agents, and you",
+      "url": "https://developer.apple.com/videos/play/wwdc2026/259"
+    }
+  ],
+  "extractedAt": "2026-07-10T07:25:35.515Z"
+}

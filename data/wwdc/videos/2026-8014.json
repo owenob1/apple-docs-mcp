@@ -1,0 +1,110 @@
+{
+  "id": "8014",
+  "year": "2026",
+  "url": "https://developer.apple.com/videos/play/wwdc2026/8014/",
+  "title": "watchOS Group Lab",
+  "speakers": [],
+  "duration": "",
+  "topics": [
+    "Design"
+  ],
+  "hasTranscript": true,
+  "hasCode": false,
+  "transcript": {
+    "fullText": "",
+    "segments": []
+  },
+  "resources": {
+    "resourceLinks": [
+      {
+        "title": "Design",
+        "url": "https://developer.apple.com/design/"
+      },
+      {
+        "title": "Accessibility",
+        "url": "https://developer.apple.com/documentation/accessibility"
+      },
+      {
+        "title": "App Intents",
+        "url": "https://developer.apple.com/documentation/appintents"
+      },
+      {
+        "title": "Developer Forums",
+        "url": "https://developer.apple.com/forums/"
+      },
+      {
+        "title": "Apple Design Awards",
+        "url": "https://developer.apple.com/design/awards/"
+      },
+      {
+        "title": "Documentation",
+        "url": "https://developer.apple.com/documentation/"
+      },
+      {
+        "title": "Technology Overviews",
+        "url": "https://developer.apple.com/documentation/TechnologyOverviews"
+      },
+      {
+        "title": "Sample Code",
+        "url": "https://developer.apple.com/documentation/SampleCode"
+      },
+      {
+        "title": "Human Interface Guidelines",
+        "url": "https://developer.apple.com/design/human-interface-guidelines/"
+      },
+      {
+        "title": "Featured Updates",
+        "url": "https://developer.apple.com/documentation/Updates"
+      },
+      {
+        "title": "iOS",
+        "url": "https://developer.apple.com/documentation/ios-ipados-release-notes"
+      },
+      {
+        "title": "macOS",
+        "url": "https://developer.apple.com/documentation/macos-release-notes"
+      },
+      {
+        "title": "watchOS",
+        "url": "https://developer.apple.com/documentation/watchos-release-notes"
+      },
+      {
+        "title": "visionOS",
+        "url": "https://developer.apple.com/documentation/visionos-release-notes/"
+      },
+      {
+        "title": "tvOS",
+        "url": "https://developer.apple.com/documentation/tvos-release-notes"
+      },
+      {
+        "title": "Xcode",
+        "url": "https://developer.apple.com/documentation/Updates/xcode"
+      },
+      {
+        "title": "Design Resources",
+        "url": "https://developer.apple.com/design/resources/"
+      },
+      {
+        "title": "Sample Code",
+        "url": "https://developer.apple.com/documentation/samplecode/"
+      },
+      {
+        "title": "Design",
+        "url": "https://developer.apple.com/videos/design/"
+      },
+      {
+        "title": "Accessibility",
+        "url": "https://developer.apple.com/documentation/accessibility/"
+      },
+      {
+        "title": "Sample Code",
+        "url": "https://developer.apple.com/documentation/samplecode"
+      },
+      {
+        "title": "Documentation Archive",
+        "url": "https://developer.apple.com/library/archive/navigation/"
+      }
+    ]
+  },
+  "extractedAt": "2026-07-10T07:25:17.353Z"
+}

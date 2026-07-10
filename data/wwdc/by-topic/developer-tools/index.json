@@ -1,7 +1,7 @@
 {
   "id": "developer-tools",
   "name": "Developer Tools",
-  "videoCount": 204,
+  "videoCount": 214,
   "years": [
     "2026",
     "2025",
@@ -18,6 +18,19 @@
     "2014"
   ],
   "videos": [
+    {
+      "id": "213",
+      "year": "2026",
+      "title": "Translate your app using agents in Xcode",
+      "topics": [
+        "Developer Tools"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/213/",
+      "dataFile": "videos/2026-213.json"
+    },
     {
       "id": "216",
       "year": "2026",
@@ -68,6 +81,33 @@
       "dataFile": "videos/2026-243.json"
     },
     {
+      "id": "258",
+      "year": "2026",
+      "title": "What’s new in Xcode 27",
+      "topics": [
+        "Developer Tools"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/258/",
+      "dataFile": "videos/2026-258.json"
+    },
+    {
+      "id": "259",
+      "year": "2026",
+      "title": "Xcode, agents, and you",
+      "topics": [
+        "Developer Tools",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/259/",
+      "dataFile": "videos/2026-259.json"
+    },
+    {
       "id": "261",
       "year": "2026",
       "title": "Build, deliver, and automate with Xcode Cloud",
@@ -84,6 +124,66 @@
       "dataFile": "videos/2026-261.json"
     },
     {
+      "id": "267",
+      "year": "2026",
+      "title": "Migrate to Swift Testing",
+      "topics": [
+        "Developer Tools",
+        "Swift",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/267/",
+      "dataFile": "videos/2026-267.json"
+    },
+    {
+      "id": "268",
+      "year": "2026",
+      "title": "Profile, fix, and verify: Improve app responsiveness with Instruments",
+      "topics": [
+        "Developer Tools",
+        "Spatial Computing",
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/268/",
+      "dataFile": "videos/2026-268.json"
+    },
+    {
+      "id": "281",
+      "year": "2026",
+      "title": "Extend Reality Composer Pro 3 functionality with Xcode",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Developer Tools",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/281/",
+      "dataFile": "videos/2026-281.json"
+    },
+    {
+      "id": "295",
+      "year": "2026",
+      "title": "Validate your App Intents adoption with AppIntentsTesting",
+      "topics": [
+        "App Services",
+        "Developer Tools"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/295/",
+      "dataFile": "videos/2026-295.json"
+    },
+    {
       "id": "344",
       "year": "2026",
       "title": "Code-along: Make your app available to Siri",
@@ -98,6 +198,52 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2026/344/",
       "dataFile": "videos/2026-344.json"
+    },
+    {
+      "id": "382",
+      "year": "2026",
+      "title": "Inside Apple Intelligence and Xcode: Special Presentation",
+      "topics": [
+        "Developer Tools",
+        "Machine Learning & AI",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/382/",
+      "dataFile": "videos/2026-382.json"
+    },
+    {
+      "id": "399",
+      "year": "2026",
+      "title": "Dub Dub Daily: Day 4",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Developer Tools",
+        "Machine Learning & AI",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/399/",
+      "dataFile": "videos/2026-399.json"
+    },
+    {
+      "id": "8013",
+      "year": "2026",
+      "title": "Xcode Tips and Tricks Group Lab",
+      "topics": [
+        "Design",
+        "Developer Tools"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/8013/",
+      "dataFile": "videos/2026-8013.json"
     },
     {
       "id": "214",
