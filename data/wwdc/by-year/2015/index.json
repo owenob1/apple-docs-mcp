@@ -14,30 +14,43 @@
   ],
   "videos": [
     {
-      "id": "805",
+      "id": "206",
       "year": "2015",
-      "title": "Apple Watch Design Tips and Tricks",
+      "title": "What's New in MapKit",
       "topics": [
-        "Design"
+        "Maps & Location"
       ],
       "duration": "",
       "hasCode": false,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2015/805/",
-      "dataFile": "videos/2015-805.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2015/206/",
+      "dataFile": "videos/2015-206.json"
     },
     {
-      "id": "802",
+      "id": "401",
       "year": "2015",
-      "title": "Designing for Apple Watch",
+      "title": "Swift and Objective-C Interoperability",
       "topics": [
-        "Design"
+        "Developer Tools"
       ],
       "duration": "",
       "hasCode": false,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2015/802/",
-      "dataFile": "videos/2015-802.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2015/401/",
+      "dataFile": "videos/2015-401.json"
+    },
+    {
+      "id": "402",
+      "year": "2015",
+      "title": "What's New in LLDB",
+      "topics": [
+        "Developer Tools"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2015/402/",
+      "dataFile": "videos/2015-402.json"
     },
     {
       "id": "504",
@@ -80,19 +93,6 @@
       "dataFile": "videos/2015-703.json"
     },
     {
-      "id": "401",
-      "year": "2015",
-      "title": "Swift and Objective-C Interoperability",
-      "topics": [
-        "Developer Tools"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2015/401/",
-      "dataFile": "videos/2015-401.json"
-    },
-    {
       "id": "705",
       "year": "2015",
       "title": "What's New in Core Motion",
@@ -107,32 +107,6 @@
       "dataFile": "videos/2015-705.json"
     },
     {
-      "id": "402",
-      "year": "2015",
-      "title": "What's New in LLDB",
-      "topics": [
-        "Developer Tools"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2015/402/",
-      "dataFile": "videos/2015-402.json"
-    },
-    {
-      "id": "206",
-      "year": "2015",
-      "title": "What's New in MapKit",
-      "topics": [
-        "Maps & Location"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2015/206/",
-      "dataFile": "videos/2015-206.json"
-    },
-    {
       "id": "719",
       "year": "2015",
       "title": "Your App and Next Generation Networks",
@@ -144,6 +118,32 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2015/719/",
       "dataFile": "videos/2015-719.json"
+    },
+    {
+      "id": "802",
+      "year": "2015",
+      "title": "Designing for Apple Watch",
+      "topics": [
+        "Design"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2015/802/",
+      "dataFile": "videos/2015-802.json"
+    },
+    {
+      "id": "805",
+      "year": "2015",
+      "title": "Apple Watch Design Tips and Tricks",
+      "topics": [
+        "Design"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2015/805/",
+      "dataFile": "videos/2015-805.json"
     }
   ]
 }

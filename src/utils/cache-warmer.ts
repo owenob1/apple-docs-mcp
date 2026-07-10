@@ -64,6 +64,8 @@ async function warmUpUpdatesCache(): Promise<void> {
     await handleGetDocumentationUpdates('all', undefined, undefined, undefined, true, 50);
 
     // Load WWDC updates
+    await handleGetDocumentationUpdates('wwdc', undefined, '2026', undefined, true, 20);
+    await handleGetDocumentationUpdates('wwdc', undefined, '2025', undefined, true, 20);
     await handleGetDocumentationUpdates('wwdc', undefined, '2024', undefined, true, 20);
     await handleGetDocumentationUpdates('wwdc', undefined, '2023', undefined, true, 20);
 

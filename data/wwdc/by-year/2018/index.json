@@ -11,30 +11,17 @@
   ],
   "videos": [
     {
-      "id": "412",
+      "id": "211",
       "year": "2018",
-      "title": "Advanced Debugging with Xcode and LLDB",
+      "title": "Introduction to Siri Shortcuts",
       "topics": [
-        "Developer Tools"
+        "App Services"
       ],
       "duration": "",
       "hasCode": false,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2018/412/",
-      "dataFile": "videos/2018-412.json"
-    },
-    {
-      "id": "408",
-      "year": "2018",
-      "title": "Building Faster in Xcode",
-      "topics": [
-        "Developer Tools"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2018/408/",
-      "dataFile": "videos/2018-408.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2018/211/",
+      "dataFile": "videos/2018-211.json"
     },
     {
       "id": "213",
@@ -50,17 +37,17 @@
       "dataFile": "videos/2018-213.json"
     },
     {
-      "id": "410",
+      "id": "227",
       "year": "2018",
-      "title": "Creating Custom Instruments",
+      "title": "Optimizing App Assets",
       "topics": [
         "Developer Tools"
       ],
       "duration": "",
       "hasCode": false,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2018/410/",
-      "dataFile": "videos/2018-410.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2018/227/",
+      "dataFile": "videos/2018-227.json"
     },
     {
       "id": "230",
@@ -76,17 +63,43 @@
       "dataFile": "videos/2018-230.json"
     },
     {
-      "id": "803",
+      "id": "405",
       "year": "2018",
-      "title": "Designing Fluid Interfaces",
+      "title": "Measuring Performance Using Logging",
       "topics": [
-        "Design"
+        "Developer Tools"
       ],
       "duration": "",
       "hasCode": false,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2018/803/",
-      "dataFile": "videos/2018-803.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2018/405/",
+      "dataFile": "videos/2018-405.json"
+    },
+    {
+      "id": "408",
+      "year": "2018",
+      "title": "Building Faster in Xcode",
+      "topics": [
+        "Developer Tools"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2018/408/",
+      "dataFile": "videos/2018-408.json"
+    },
+    {
+      "id": "410",
+      "year": "2018",
+      "title": "Creating Custom Instruments",
+      "topics": [
+        "Developer Tools"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2018/410/",
+      "dataFile": "videos/2018-410.json"
     },
     {
       "id": "411",
@@ -102,43 +115,30 @@
       "dataFile": "videos/2018-411.json"
     },
     {
-      "id": "802",
+      "id": "412",
       "year": "2018",
-      "title": "Intentional Design",
+      "title": "Advanced Debugging with Xcode and LLDB",
       "topics": [
-        "Design"
+        "Developer Tools"
       ],
       "duration": "",
       "hasCode": false,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2018/802/",
-      "dataFile": "videos/2018-802.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2018/412/",
+      "dataFile": "videos/2018-412.json"
     },
     {
-      "id": "715",
+      "id": "414",
       "year": "2018",
-      "title": "Introducing Network.framework: A modern alternative to Sockets",
+      "title": "Understanding Crashes and Crash Logs",
       "topics": [
-        "System Services"
+        "Developer Tools"
       ],
       "duration": "",
       "hasCode": false,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2018/715/",
-      "dataFile": "videos/2018-715.json"
-    },
-    {
-      "id": "211",
-      "year": "2018",
-      "title": "Introduction to Siri Shortcuts",
-      "topics": [
-        "App Services"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2018/211/",
-      "dataFile": "videos/2018-211.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2018/414/",
+      "dataFile": "videos/2018-414.json"
     },
     {
       "id": "416",
@@ -154,30 +154,17 @@
       "dataFile": "videos/2018-416.json"
     },
     {
-      "id": "405",
+      "id": "417",
       "year": "2018",
-      "title": "Measuring Performance Using Logging",
+      "title": "Testing Tips & Tricks",
       "topics": [
         "Developer Tools"
       ],
       "duration": "",
       "hasCode": false,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2018/405/",
-      "dataFile": "videos/2018-405.json"
-    },
-    {
-      "id": "612",
-      "year": "2018",
-      "title": "Metal Game Performance Optimization",
-      "topics": [
-        "Developer Tools"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2018/612/",
-      "dataFile": "videos/2018-612.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2018/417/",
+      "dataFile": "videos/2018-417.json"
     },
     {
       "id": "608",
@@ -193,30 +180,30 @@
       "dataFile": "videos/2018-608.json"
     },
     {
-      "id": "227",
+      "id": "612",
       "year": "2018",
-      "title": "Optimizing App Assets",
+      "title": "Metal Game Performance Optimization",
       "topics": [
         "Developer Tools"
       ],
       "duration": "",
       "hasCode": false,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2018/227/",
-      "dataFile": "videos/2018-227.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2018/612/",
+      "dataFile": "videos/2018-612.json"
     },
     {
-      "id": "417",
+      "id": "715",
       "year": "2018",
-      "title": "Testing Tips & Tricks",
+      "title": "Introducing Network.framework: A modern alternative to Sockets",
       "topics": [
-        "Developer Tools"
+        "System Services"
       ],
       "duration": "",
       "hasCode": false,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2018/417/",
-      "dataFile": "videos/2018-417.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2018/715/",
+      "dataFile": "videos/2018-715.json"
     },
     {
       "id": "801",
@@ -232,17 +219,30 @@
       "dataFile": "videos/2018-801.json"
     },
     {
-      "id": "414",
+      "id": "802",
       "year": "2018",
-      "title": "Understanding Crashes and Crash Logs",
+      "title": "Intentional Design",
       "topics": [
-        "Developer Tools"
+        "Design"
       ],
       "duration": "",
       "hasCode": false,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2018/414/",
-      "dataFile": "videos/2018-414.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2018/802/",
+      "dataFile": "videos/2018-802.json"
+    },
+    {
+      "id": "803",
+      "year": "2018",
+      "title": "Designing Fluid Interfaces",
+      "topics": [
+        "Design"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2018/803/",
+      "dataFile": "videos/2018-803.json"
     }
   ]
 }

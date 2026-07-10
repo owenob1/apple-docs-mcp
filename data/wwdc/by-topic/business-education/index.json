@@ -14,6 +14,19 @@
   ],
   "videos": [
     {
+      "id": "203",
+      "year": "2025",
+      "title": "Get to know the ManagedApp Framework",
+      "topics": [
+        "Business & Education"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2025/203/",
+      "dataFile": "videos/2025-203.json"
+    },
+    {
       "id": "223",
       "year": "2025",
       "title": "Explore enhancements to your spatial business app",
@@ -26,19 +39,6 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2025/223/",
       "dataFile": "videos/2025-223.json"
-    },
-    {
-      "id": "203",
-      "year": "2025",
-      "title": "Get to know the ManagedApp Framework",
-      "topics": [
-        "Business & Education"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2025/203/",
-      "dataFile": "videos/2025-203.json"
     },
     {
       "id": "258",
@@ -98,45 +98,6 @@
       "dataFile": "videos/2024-10143.json"
     },
     {
-      "id": "10263",
-      "year": "2023",
-      "title": "Deploy passkeys at work",
-      "topics": [
-        "Business & Education"
-      ],
-      "duration": "",
-      "hasCode": true,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2023/10263/",
-      "dataFile": "videos/2023-10263.json"
-    },
-    {
-      "id": "10254",
-      "year": "2023",
-      "title": "Do more with Managed Apple IDs",
-      "topics": [
-        "Business & Education"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2023/10254/",
-      "dataFile": "videos/2023-10254.json"
-    },
-    {
-      "id": "10041",
-      "year": "2023",
-      "title": "Explore advances in declarative device management",
-      "topics": [
-        "Business & Education"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2023/10041/",
-      "dataFile": "videos/2023-10041.json"
-    },
-    {
       "id": "10039",
       "year": "2023",
       "title": "Meet device management for Apple Watch",
@@ -163,17 +124,56 @@
       "dataFile": "videos/2023-10040.json"
     },
     {
-      "id": "10046",
-      "year": "2022",
-      "title": "Adopt declarative device management",
+      "id": "10041",
+      "year": "2023",
+      "title": "Explore advances in declarative device management",
+      "topics": [
+        "Business & Education"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2023/10041/",
+      "dataFile": "videos/2023-10041.json"
+    },
+    {
+      "id": "10254",
+      "year": "2023",
+      "title": "Do more with Managed Apple IDs",
+      "topics": [
+        "Business & Education"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2023/10254/",
+      "dataFile": "videos/2023-10254.json"
+    },
+    {
+      "id": "10263",
+      "year": "2023",
+      "title": "Deploy passkeys at work",
       "topics": [
         "Business & Education"
       ],
       "duration": "",
       "hasCode": true,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2022/10046/",
-      "dataFile": "videos/2022-10046.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2023/10263/",
+      "dataFile": "videos/2023-10263.json"
+    },
+    {
+      "id": "10002",
+      "year": "2022",
+      "title": "Create macOS or Linux virtual machines",
+      "topics": [
+        "Business & Education"
+      ],
+      "duration": "",
+      "hasCode": true,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2022/10002/",
+      "dataFile": "videos/2022-10002.json"
     },
     {
       "id": "10018",
@@ -189,19 +189,56 @@
       "dataFile": "videos/2022-10018.json"
     },
     {
-      "id": "110348",
+      "id": "10045",
       "year": "2022",
-      "title": "Build your first app in Swift Playgrounds",
+      "title": "What's new in managing Apple devices",
       "topics": [
-        "Business & Education",
-        "Developer Tools",
-        "Essentials"
+        "Business & Education"
       ],
       "duration": "",
       "hasCode": true,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2022/110348/",
-      "dataFile": "videos/2022-110348.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2022/10045/",
+      "dataFile": "videos/2022-10045.json"
+    },
+    {
+      "id": "10046",
+      "year": "2022",
+      "title": "Adopt declarative device management",
+      "topics": [
+        "Business & Education"
+      ],
+      "duration": "",
+      "hasCode": true,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2022/10046/",
+      "dataFile": "videos/2022-10046.json"
+    },
+    {
+      "id": "10053",
+      "year": "2022",
+      "title": "Discover Sign in with Apple at Work & School",
+      "topics": [
+        "Business & Education"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2022/10053/",
+      "dataFile": "videos/2022-10053.json"
+    },
+    {
+      "id": "10143",
+      "year": "2022",
+      "title": "Discover Managed Device Attestation",
+      "topics": [
+        "Business & Education"
+      ],
+      "duration": "",
+      "hasCode": true,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2022/10143/",
+      "dataFile": "videos/2022-10143.json"
     },
     {
       "id": "10152",
@@ -219,60 +256,6 @@
       "dataFile": "videos/2022-10152.json"
     },
     {
-      "id": "110349",
-      "year": "2022",
-      "title": "Create engaging content for Swift Playgrounds",
-      "topics": [
-        "Business & Education",
-        "Developer Tools",
-        "Essentials"
-      ],
-      "duration": "",
-      "hasCode": true,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2022/110349/",
-      "dataFile": "videos/2022-110349.json"
-    },
-    {
-      "id": "10002",
-      "year": "2022",
-      "title": "Create macOS or Linux virtual machines",
-      "topics": [
-        "Business & Education"
-      ],
-      "duration": "",
-      "hasCode": true,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2022/10002/",
-      "dataFile": "videos/2022-10002.json"
-    },
-    {
-      "id": "10143",
-      "year": "2022",
-      "title": "Discover Managed Device Attestation",
-      "topics": [
-        "Business & Education"
-      ],
-      "duration": "",
-      "hasCode": true,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2022/10143/",
-      "dataFile": "videos/2022-10143.json"
-    },
-    {
-      "id": "10053",
-      "year": "2022",
-      "title": "Discover Sign in with Apple at Work & School",
-      "topics": [
-        "Business & Education"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2022/10053/",
-      "dataFile": "videos/2022-10053.json"
-    },
-    {
       "id": "110335",
       "year": "2022",
       "title": "Explore Apple Business Essentials",
@@ -284,32 +267,6 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2022/110335/",
       "dataFile": "videos/2022-110335.json"
-    },
-    {
-      "id": "110345",
-      "year": "2022",
-      "title": "What’s new in Endpoint Security",
-      "topics": [
-        "Business & Education"
-      ],
-      "duration": "",
-      "hasCode": true,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2022/110345/",
-      "dataFile": "videos/2022-110345.json"
-    },
-    {
-      "id": "10045",
-      "year": "2022",
-      "title": "What's new in managing Apple devices",
-      "topics": [
-        "Business & Education"
-      ],
-      "duration": "",
-      "hasCode": true,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2022/10045/",
-      "dataFile": "videos/2022-10045.json"
     },
     {
       "id": "110336",
@@ -327,6 +284,49 @@
       "dataFile": "videos/2022-110336.json"
     },
     {
+      "id": "110345",
+      "year": "2022",
+      "title": "What’s new in Endpoint Security",
+      "topics": [
+        "Business & Education"
+      ],
+      "duration": "",
+      "hasCode": true,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2022/110345/",
+      "dataFile": "videos/2022-110345.json"
+    },
+    {
+      "id": "110348",
+      "year": "2022",
+      "title": "Build your first app in Swift Playgrounds",
+      "topics": [
+        "Business & Education",
+        "Developer Tools",
+        "Essentials"
+      ],
+      "duration": "",
+      "hasCode": true,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2022/110348/",
+      "dataFile": "videos/2022-110348.json"
+    },
+    {
+      "id": "110349",
+      "year": "2022",
+      "title": "Create engaging content for Swift Playgrounds",
+      "topics": [
+        "Business & Education",
+        "Developer Tools",
+        "Essentials"
+      ],
+      "duration": "",
+      "hasCode": true,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2022/110349/",
+      "dataFile": "videos/2022-110349.json"
+    },
+    {
       "id": "10045",
       "year": "2021",
       "title": "Create custom audio experiences with ShazamKit",
@@ -339,6 +339,48 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2021/10045/",
       "dataFile": "videos/2021-10045.json"
+    },
+    {
+      "id": "10129",
+      "year": "2021",
+      "title": "Manage software updates in your organization",
+      "topics": [
+        "App Store, Distribution & Marketing",
+        "Business & Education"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2021/10129/",
+      "dataFile": "videos/2021-10129.json"
+    },
+    {
+      "id": "10130",
+      "year": "2021",
+      "title": "What’s new in managing Apple devices",
+      "topics": [
+        "App Store, Distribution & Marketing",
+        "Business & Education"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2021/10130/",
+      "dataFile": "videos/2021-10130.json"
+    },
+    {
+      "id": "10131",
+      "year": "2021",
+      "title": "Meet declarative device management",
+      "topics": [
+        "App Store, Distribution & Marketing",
+        "Business & Education"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2021/10131/",
+      "dataFile": "videos/2021-10131.json"
     },
     {
       "id": "10136",
@@ -369,6 +411,19 @@
       "dataFile": "videos/2021-10137.json"
     },
     {
+      "id": "10257",
+      "year": "2021",
+      "title": "Meet ClassKit for file-based apps",
+      "topics": [
+        "Business & Education"
+      ],
+      "duration": "",
+      "hasCode": true,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2021/10257/",
+      "dataFile": "videos/2021-10257.json"
+    },
+    {
       "id": "10297",
       "year": "2021",
       "title": "Manage devices with Apple Configurator",
@@ -383,139 +438,17 @@
       "dataFile": "videos/2021-10297.json"
     },
     {
-      "id": "10129",
-      "year": "2021",
-      "title": "Manage software updates in your organization",
-      "topics": [
-        "App Store, Distribution & Marketing",
-        "Business & Education"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2021/10129/",
-      "dataFile": "videos/2021-10129.json"
-    },
-    {
-      "id": "10257",
-      "year": "2021",
-      "title": "Meet ClassKit for file-based apps",
+      "id": "10005",
+      "year": "2020",
+      "title": "What's new in assessment",
       "topics": [
         "Business & Education"
       ],
       "duration": "",
       "hasCode": true,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2021/10257/",
-      "dataFile": "videos/2021-10257.json"
-    },
-    {
-      "id": "10131",
-      "year": "2021",
-      "title": "Meet declarative device management",
-      "topics": [
-        "App Store, Distribution & Marketing",
-        "Business & Education"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2021/10131/",
-      "dataFile": "videos/2021-10131.json"
-    },
-    {
-      "id": "10130",
-      "year": "2021",
-      "title": "What’s new in managing Apple devices",
-      "topics": [
-        "App Store, Distribution & Marketing",
-        "Business & Education"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2021/10130/",
-      "dataFile": "videos/2021-10130.json"
-    },
-    {
-      "id": "10140",
-      "year": "2020",
-      "title": "Build location-aware enterprise apps",
-      "topics": [
-        "Accessibility & Inclusion",
-        "Business & Education"
-      ],
-      "duration": "",
-      "hasCode": true,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2020/10140/",
-      "dataFile": "videos/2020-10140.json"
-    },
-    {
-      "id": "10142",
-      "year": "2020",
-      "title": "Build scalable enterprise app suites",
-      "topics": [
-        "Business & Education"
-      ],
-      "duration": "",
-      "hasCode": true,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2020/10142/",
-      "dataFile": "videos/2020-10142.json"
-    },
-    {
-      "id": "10222",
-      "year": "2020",
-      "title": "Create custom apps for employees",
-      "topics": [
-        "Business & Education"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2020/10222/",
-      "dataFile": "videos/2020-10222.json"
-    },
-    {
-      "id": "10204",
-      "year": "2020",
-      "title": "Create great enterprise apps: A chat with Box's Aaron Levie",
-      "topics": [
-        "Business & Education"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2020/10204/",
-      "dataFile": "videos/2020-10204.json"
-    },
-    {
-      "id": "10667",
-      "year": "2020",
-      "title": "Custom app distribution with Apple Business Manager",
-      "topics": [
-        "Business & Education"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2020/10667/",
-      "dataFile": "videos/2020-10667.json"
-    },
-    {
-      "id": "10223",
-      "year": "2020",
-      "title": "Deploy Apple devices using zero-touch",
-      "topics": [
-        "App Store, Distribution & Marketing",
-        "Business & Education"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2020/10223/",
-      "dataFile": "videos/2020-10223.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2020/10005/",
+      "dataFile": "videos/2020-10005.json"
     },
     {
       "id": "10138",
@@ -546,43 +479,71 @@
       "dataFile": "videos/2020-10139.json"
     },
     {
-      "id": "10684",
+      "id": "10140",
       "year": "2020",
-      "title": "Swan's Quest, Chapter 4: The sequence completes",
+      "title": "Build location-aware enterprise apps",
       "topics": [
+        "Accessibility & Inclusion",
         "Business & Education"
       ],
       "duration": "",
       "hasCode": true,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2020/10684/",
-      "dataFile": "videos/2020-10684.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2020/10140/",
+      "dataFile": "videos/2020-10140.json"
     },
     {
-      "id": "10005",
+      "id": "10142",
       "year": "2020",
-      "title": "What's new in assessment",
+      "title": "Build scalable enterprise app suites",
       "topics": [
         "Business & Education"
       ],
       "duration": "",
       "hasCode": true,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2020/10005/",
-      "dataFile": "videos/2020-10005.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2020/10142/",
+      "dataFile": "videos/2020-10142.json"
     },
     {
-      "id": "10672",
+      "id": "10204",
       "year": "2020",
-      "title": "What's new in ClassKit",
+      "title": "Create great enterprise apps: A chat with Box's Aaron Levie",
       "topics": [
         "Business & Education"
       ],
       "duration": "",
-      "hasCode": true,
+      "hasCode": false,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2020/10672/",
-      "dataFile": "videos/2020-10672.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2020/10204/",
+      "dataFile": "videos/2020-10204.json"
+    },
+    {
+      "id": "10222",
+      "year": "2020",
+      "title": "Create custom apps for employees",
+      "topics": [
+        "Business & Education"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2020/10222/",
+      "dataFile": "videos/2020-10222.json"
+    },
+    {
+      "id": "10223",
+      "year": "2020",
+      "title": "Deploy Apple devices using zero-touch",
+      "topics": [
+        "App Store, Distribution & Marketing",
+        "Business & Education"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2020/10223/",
+      "dataFile": "videos/2020-10223.json"
     },
     {
       "id": "10658",
@@ -598,6 +559,58 @@
       "dataFile": "videos/2020-10658.json"
     },
     {
+      "id": "10667",
+      "year": "2020",
+      "title": "Custom app distribution with Apple Business Manager",
+      "topics": [
+        "Business & Education"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2020/10667/",
+      "dataFile": "videos/2020-10667.json"
+    },
+    {
+      "id": "10672",
+      "year": "2020",
+      "title": "What's new in ClassKit",
+      "topics": [
+        "Business & Education"
+      ],
+      "duration": "",
+      "hasCode": true,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2020/10672/",
+      "dataFile": "videos/2020-10672.json"
+    },
+    {
+      "id": "10684",
+      "year": "2020",
+      "title": "Swan's Quest, Chapter 4: The sequence completes",
+      "topics": [
+        "Business & Education"
+      ],
+      "duration": "",
+      "hasCode": true,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2020/10684/",
+      "dataFile": "videos/2020-10684.json"
+    },
+    {
+      "id": "236",
+      "year": "2019",
+      "title": "What’s New in MapKit and MapKit JS",
+      "topics": [
+        "Business & Education"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2019/236/",
+      "dataFile": "videos/2019-236.json"
+    },
+    {
       "id": "241",
       "year": "2019",
       "title": "Adding Indoor Maps to your App and Website",
@@ -609,20 +622,6 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2019/241/",
       "dataFile": "videos/2019-241.json"
-    },
-    {
-      "id": "304",
-      "year": "2019",
-      "title": "App Distribution – From Ad-hoc to Enterprise",
-      "topics": [
-        "App Store, Distribution & Marketing",
-        "Business & Education"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2019/304/",
-      "dataFile": "videos/2019-304.json"
     },
     {
       "id": "245",
@@ -665,17 +664,31 @@
       "dataFile": "videos/2019-303.json"
     },
     {
-      "id": "236",
+      "id": "304",
       "year": "2019",
-      "title": "What’s New in MapKit and MapKit JS",
+      "title": "App Distribution – From Ad-hoc to Enterprise",
+      "topics": [
+        "App Store, Distribution & Marketing",
+        "Business & Education"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2019/304/",
+      "dataFile": "videos/2019-304.json"
+    },
+    {
+      "id": "605",
+      "year": "2017",
+      "title": "SceneKit in Swift Playgrounds",
       "topics": [
         "Business & Education"
       ],
       "duration": "",
       "hasCode": false,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2019/236/",
-      "dataFile": "videos/2019-236.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2017/605/",
+      "dataFile": "videos/2017-605.json"
     },
     {
       "id": "716",
@@ -690,19 +703,6 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2017/716/",
       "dataFile": "videos/2017-716.json"
-    },
-    {
-      "id": "605",
-      "year": "2017",
-      "title": "SceneKit in Swift Playgrounds",
-      "topics": [
-        "Business & Education"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2017/605/",
-      "dataFile": "videos/2017-605.json"
     }
   ]
 }

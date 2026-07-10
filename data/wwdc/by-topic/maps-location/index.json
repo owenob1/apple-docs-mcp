@@ -5,7 +5,6 @@
   "years": [
     "2025",
     "2024",
-    "2023",
     "2022",
     "2021",
     "2020",
@@ -83,17 +82,17 @@
       "dataFile": "videos/2024-10212.json"
     },
     {
-      "id": "10180",
+      "id": "10043",
       "year": "2023",
-      "title": "Discover streamlined location updates",
+      "title": "Meet MapKit for SwiftUI",
       "topics": [
-        "App Services"
+        "Essentials"
       ],
       "duration": "",
-      "hasCode": true,
+      "hasCode": false,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2023/10180/",
-      "dataFile": "videos/2023-10180.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2023/10043/",
+      "dataFile": "videos/2023-10043.json"
     },
     {
       "id": "10146",
@@ -122,17 +121,30 @@
       "dataFile": "videos/2023-10147.json"
     },
     {
-      "id": "10043",
+      "id": "10180",
       "year": "2023",
-      "title": "Meet MapKit for SwiftUI",
+      "title": "Discover streamlined location updates",
       "topics": [
-        "Essentials"
+        "App Services"
       ],
       "duration": "",
-      "hasCode": false,
+      "hasCode": true,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2023/10043/",
-      "dataFile": "videos/2023-10043.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2023/10180/",
+      "dataFile": "videos/2023-10180.json"
+    },
+    {
+      "id": "10003",
+      "year": "2022",
+      "title": "Meet WeatherKit",
+      "topics": [
+        "App Services"
+      ],
+      "duration": "",
+      "hasCode": true,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2022/10003/",
+      "dataFile": "videos/2022-10003.json"
     },
     {
       "id": "10006",
@@ -149,17 +161,17 @@
       "dataFile": "videos/2022-10006.json"
     },
     {
-      "id": "10003",
+      "id": "10008",
       "year": "2022",
-      "title": "Meet WeatherKit",
+      "title": "What's new in Nearby Interaction",
       "topics": [
         "App Services"
       ],
       "duration": "",
-      "hasCode": true,
+      "hasCode": false,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2022/10003/",
-      "dataFile": "videos/2022-10003.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2022/10008/",
+      "dataFile": "videos/2022-10008.json"
     },
     {
       "id": "10035",
@@ -176,17 +188,17 @@
       "dataFile": "videos/2022-10035.json"
     },
     {
-      "id": "10008",
-      "year": "2022",
-      "title": "What's new in Nearby Interaction",
+      "id": "10102",
+      "year": "2021",
+      "title": "Meet the Location Button",
       "topics": [
-        "App Services"
+        "Essentials"
       ],
       "duration": "",
       "hasCode": false,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2022/10008/",
-      "dataFile": "videos/2022-10008.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2021/10102/",
+      "dataFile": "videos/2021-10102.json"
     },
     {
       "id": "10165",
@@ -201,33 +213,6 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2021/10165/",
       "dataFile": "videos/2021-10165.json"
-    },
-    {
-      "id": "10102",
-      "year": "2021",
-      "title": "Meet the Location Button",
-      "topics": [
-        "Essentials"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2021/10102/",
-      "dataFile": "videos/2021-10102.json"
-    },
-    {
-      "id": "10197",
-      "year": "2020",
-      "title": "Broaden your reach with Siri Event Suggestions",
-      "topics": [
-        "App Services",
-        "Developer Tools"
-      ],
-      "duration": "",
-      "hasCode": true,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2020/10197/",
-      "dataFile": "videos/2020-10197.json"
     },
     {
       "id": "10140",
@@ -257,17 +242,18 @@
       "dataFile": "videos/2020-10162.json"
     },
     {
-      "id": "10668",
+      "id": "10197",
       "year": "2020",
-      "title": "Meet Nearby Interaction",
+      "title": "Broaden your reach with Siri Event Suggestions",
       "topics": [
-        "Maps & Location"
+        "App Services",
+        "Developer Tools"
       ],
       "duration": "",
       "hasCode": true,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2020/10668/",
-      "dataFile": "videos/2020-10668.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2020/10197/",
+      "dataFile": "videos/2020-10197.json"
     },
     {
       "id": "10660",
@@ -282,6 +268,32 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2020/10660/",
       "dataFile": "videos/2020-10660.json"
+    },
+    {
+      "id": "10668",
+      "year": "2020",
+      "title": "Meet Nearby Interaction",
+      "topics": [
+        "Maps & Location"
+      ],
+      "duration": "",
+      "hasCode": true,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2020/10668/",
+      "dataFile": "videos/2020-10668.json"
+    },
+    {
+      "id": "236",
+      "year": "2019",
+      "title": "What’s New in MapKit and MapKit JS",
+      "topics": [
+        "Business & Education"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2019/236/",
+      "dataFile": "videos/2019-236.json"
     },
     {
       "id": "241",
@@ -321,19 +333,6 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2019/705/",
       "dataFile": "videos/2019-705.json"
-    },
-    {
-      "id": "236",
-      "year": "2019",
-      "title": "What’s New in MapKit and MapKit JS",
-      "topics": [
-        "Business & Education"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2019/236/",
-      "dataFile": "videos/2019-236.json"
     },
     {
       "id": "241",

@@ -1,0 +1,508 @@
+{
+  "year": "2026",
+  "videoCount": 33,
+  "topics": [
+    "App Services",
+    "Audio & Video",
+    "Design",
+    "Developer Tools",
+    "Essentials",
+    "Graphics & Games",
+    "Machine Learning & AI",
+    "Photos & Camera",
+    "Privacy & Security",
+    "Safari & Web",
+    "Spatial Computing",
+    "Swift",
+    "SwiftUI & UI Frameworks",
+    "System Services"
+  ],
+  "videos": [
+    {
+      "id": "101",
+      "year": "2026",
+      "title": "Keynote",
+      "topics": [
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/101/",
+      "dataFile": "videos/2026-101.json"
+    },
+    {
+      "id": "102",
+      "year": "2026",
+      "title": "Platforms State of the Union",
+      "topics": [
+        "Essentials"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/102/",
+      "dataFile": "videos/2026-102.json"
+    },
+    {
+      "id": "111",
+      "year": "2026",
+      "title": "Keynote (ASL)",
+      "topics": [
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/111/",
+      "dataFile": "videos/2026-111.json"
+    },
+    {
+      "id": "112",
+      "year": "2026",
+      "title": "Platforms State of the Union (ASL)",
+      "topics": [
+        "Essentials"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/112/",
+      "dataFile": "videos/2026-112.json"
+    },
+    {
+      "id": "121",
+      "year": "2026",
+      "title": "Announcing Apple’s next big step for Siri and iPhone",
+      "topics": [
+        "App Services",
+        "Machine Learning & AI",
+        "Photos & Camera"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/121/",
+      "dataFile": "videos/2026-121.json"
+    },
+    {
+      "id": "122",
+      "year": "2026",
+      "title": "WWDC26 Platforms State of the Union Recap",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Graphics & Games"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/122/",
+      "dataFile": "videos/2026-122.json"
+    },
+    {
+      "id": "216",
+      "year": "2026",
+      "title": "Create web extensions for Safari",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Developer Tools",
+        "Safari & Web",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/216/",
+      "dataFile": "videos/2026-216.json"
+    },
+    {
+      "id": "226",
+      "year": "2026",
+      "title": "Create live communication experiences",
+      "topics": [
+        "Essentials"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/226/",
+      "dataFile": "videos/2026-226.json"
+    },
+    {
+      "id": "227",
+      "year": "2026",
+      "title": "Create UI prototypes using agents in Xcode",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Developer Tools",
+        "Machine Learning & AI",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/227/",
+      "dataFile": "videos/2026-227.json"
+    },
+    {
+      "id": "240",
+      "year": "2026",
+      "title": "Build intelligent Siri experiences with App Schemas",
+      "topics": [
+        "App Services",
+        "Design",
+        "SwiftUI & UI Frameworks"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/240/",
+      "dataFile": "videos/2026-240.json"
+    },
+    {
+      "id": "242",
+      "year": "2026",
+      "title": "Build agentic app experiences with the Foundation Models framework",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Machine Learning & AI",
+        "Spatial Computing",
+        "System Services"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/242/",
+      "dataFile": "videos/2026-242.json"
+    },
+    {
+      "id": "243",
+      "year": "2026",
+      "title": "Debug and profile agentic app experiences with Instruments",
+      "topics": [
+        "Developer Tools",
+        "Spatial Computing",
+        "System Services"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/243/",
+      "dataFile": "videos/2026-243.json"
+    },
+    {
+      "id": "251",
+      "year": "2026",
+      "title": "Communicate your brand identity on iOS",
+      "topics": [
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/251/",
+      "dataFile": "videos/2026-251.json"
+    },
+    {
+      "id": "261",
+      "year": "2026",
+      "title": "Build, deliver, and automate with Xcode Cloud",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Developer Tools",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/261/",
+      "dataFile": "videos/2026-261.json"
+    },
+    {
+      "id": "265",
+      "year": "2026",
+      "title": "Build real-time apps and services with gRPC and Swift",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/265/",
+      "dataFile": "videos/2026-265.json"
+    },
+    {
+      "id": "271",
+      "year": "2026",
+      "title": "Code-along: Build powerful drag and drop in SwiftUI",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Graphics & Games",
+        "Machine Learning & AI",
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/271/",
+      "dataFile": "videos/2026-271.json"
+    },
+    {
+      "id": "275",
+      "year": "2026",
+      "title": "Code-along: Add persistence with SwiftData",
+      "topics": [
+        "Machine Learning & AI",
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/275/",
+      "dataFile": "videos/2026-275.json"
+    },
+    {
+      "id": "284",
+      "year": "2026",
+      "title": "Collaborate on structured 3D models in visionOS",
+      "topics": [
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/284/",
+      "dataFile": "videos/2026-284.json"
+    },
+    {
+      "id": "287",
+      "year": "2026",
+      "title": "Build next-generation experiences with visionOS 27",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Graphics & Games",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/287/",
+      "dataFile": "videos/2026-287.json"
+    },
+    {
+      "id": "290",
+      "year": "2026",
+      "title": "Craft clear names for features and labels in your app",
+      "topics": [
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/290/",
+      "dataFile": "videos/2026-290.json"
+    },
+    {
+      "id": "297",
+      "year": "2026",
+      "title": "Best practices for integrating visual intelligence in your app",
+      "topics": [
+        "Machine Learning & AI",
+        "Photos & Camera"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/297/",
+      "dataFile": "videos/2026-297.json"
+    },
+    {
+      "id": "299",
+      "year": "2026",
+      "title": "Create robust evaluations for agentic apps",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/299/",
+      "dataFile": "videos/2026-299.json"
+    },
+    {
+      "id": "303",
+      "year": "2026",
+      "title": "Build a responsive camera app that launches quickly",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Photos & Camera"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/303/",
+      "dataFile": "videos/2026-303.json"
+    },
+    {
+      "id": "319",
+      "year": "2026",
+      "title": "Build with the new Apple Foundation Model on Private Cloud Compute",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Privacy & Security",
+        "System Services"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/319/",
+      "dataFile": "videos/2026-319.json"
+    },
+    {
+      "id": "322",
+      "year": "2026",
+      "title": "Compose advanced graphics effects with SwiftUI",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Graphics & Games",
+        "Swift"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/322/",
+      "dataFile": "videos/2026-322.json"
+    },
+    {
+      "id": "334",
+      "year": "2026",
+      "title": "Build AI-powered scripts with the fm CLI and Python SDK",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Machine Learning & AI",
+        "System Services"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/334/",
+      "dataFile": "videos/2026-334.json"
+    },
+    {
+      "id": "338",
+      "year": "2026",
+      "title": "Build live production tools for Apple Immersive Video",
+      "topics": [
+        "Audio & Video",
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/338/",
+      "dataFile": "videos/2026-338.json"
+    },
+    {
+      "id": "339",
+      "year": "2026",
+      "title": "Bring an LLM provider to the Foundation Models framework",
+      "topics": [
+        "System Services"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/339/",
+      "dataFile": "videos/2026-339.json"
+    },
+    {
+      "id": "344",
+      "year": "2026",
+      "title": "Code-along: Make your app available to Siri",
+      "topics": [
+        "App Services",
+        "Developer Tools",
+        "Machine Learning & AI",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/344/",
+      "dataFile": "videos/2026-344.json"
+    },
+    {
+      "id": "356",
+      "year": "2026",
+      "title": "Bringing Cyberpunk 2077 to Mac",
+      "topics": [
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/356/",
+      "dataFile": "videos/2026-356.json"
+    },
+    {
+      "id": "359",
+      "year": "2026",
+      "title": "Build real-time neural rendering pipelines with Metal",
+      "topics": [
+        "Design",
+        "SwiftUI & UI Frameworks",
+        "Graphics & Games",
+        "Machine Learning & AI",
+        "Spatial Computing"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/359/",
+      "dataFile": "videos/2026-359.json"
+    },
+    {
+      "id": "375",
+      "year": "2026",
+      "title": "Create high-quality images using Image Playground",
+      "topics": [
+        "Photos & Camera"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/375/",
+      "dataFile": "videos/2026-375.json"
+    },
+    {
+      "id": "394",
+      "year": "2026",
+      "title": "Get ready for WWDC26",
+      "topics": [
+        "Essentials"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/394/",
+      "dataFile": "videos/2026-394.json"
+    }
+  ]
+}

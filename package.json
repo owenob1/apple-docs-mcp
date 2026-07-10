@@ -34,6 +34,9 @@
     "test": "jest",
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage",
+    "generate:wwdc": "tsx scripts/generate-wwdc-data.ts",
+    "generate:wwdc:dry": "tsx scripts/generate-wwdc-data.ts --dry-run",
+    "generate:wwdc:all": "tsx scripts/generate-wwdc-data.ts --year all",
     "test:ci": "jest --ci --coverage --watchAll=false",
     "prepublishOnly": "pnpm run clean && pnpm run build && pnpm run test:ci",
     "release:patch": "npm version patch && git push origin main --tags && npm publish",
@@ -73,5 +76,8 @@
     "ts-jest": "^29.4.0",
     "tsx": "^4.20.3",
     "typescript": "^5.3.3"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild", "unrs-resolver"]
   }
 }

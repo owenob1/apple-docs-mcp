@@ -15,19 +15,6 @@
   ],
   "videos": [
     {
-      "id": "238",
-      "year": "2025",
-      "title": "Customize your app for Assistive Access",
-      "topics": [
-        "Accessibility & Inclusion"
-      ],
-      "duration": "",
-      "hasCode": true,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2025/238/",
-      "dataFile": "videos/2025-238.json"
-    },
-    {
       "id": "224",
       "year": "2025",
       "title": "Evaluate your app for Accessibility Nutrition Labels",
@@ -52,6 +39,19 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2025/229/",
       "dataFile": "videos/2025-229.json"
+    },
+    {
+      "id": "238",
+      "year": "2025",
+      "title": "Customize your app for Assistive Access",
+      "topics": [
+        "Accessibility & Inclusion"
+      ],
+      "duration": "",
+      "hasCode": true,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2025/238/",
+      "dataFile": "videos/2025-238.json"
     },
     {
       "id": "316",
@@ -95,44 +95,17 @@
       "dataFile": "videos/2024-10074.json"
     },
     {
-      "id": "10036",
+      "id": "10032",
       "year": "2023",
-      "title": "Build accessible apps with SwiftUI and UIKit",
+      "title": "Meet Assistive Access",
       "topics": [
         "Accessibility & Inclusion"
-      ],
-      "duration": "",
-      "hasCode": true,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2023/10036/",
-      "dataFile": "videos/2023-10036.json"
-    },
-    {
-      "id": "10034",
-      "year": "2023",
-      "title": "Create accessible spatial experiences",
-      "topics": [
-        "Accessibility & Inclusion"
-      ],
-      "duration": "",
-      "hasCode": true,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2023/10034/",
-      "dataFile": "videos/2023-10034.json"
-    },
-    {
-      "id": "10078",
-      "year": "2023",
-      "title": "Design considerations for vision and motion",
-      "topics": [
-        "Accessibility & Inclusion",
-        "Design"
       ],
       "duration": "",
       "hasCode": false,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2023/10078/",
-      "dataFile": "videos/2023-10078.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2023/10032/",
+      "dataFile": "videos/2023-10032.json"
     },
     {
       "id": "10033",
@@ -148,17 +121,17 @@
       "dataFile": "videos/2023-10033.json"
     },
     {
-      "id": "10032",
+      "id": "10034",
       "year": "2023",
-      "title": "Meet Assistive Access",
+      "title": "Create accessible spatial experiences",
       "topics": [
         "Accessibility & Inclusion"
       ],
       "duration": "",
-      "hasCode": false,
+      "hasCode": true,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2023/10032/",
-      "dataFile": "videos/2023-10032.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2023/10034/",
+      "dataFile": "videos/2023-10034.json"
     },
     {
       "id": "10035",
@@ -175,6 +148,33 @@
       "dataFile": "videos/2023-10035.json"
     },
     {
+      "id": "10036",
+      "year": "2023",
+      "title": "Build accessible apps with SwiftUI and UIKit",
+      "topics": [
+        "Accessibility & Inclusion"
+      ],
+      "duration": "",
+      "hasCode": true,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2023/10036/",
+      "dataFile": "videos/2023-10036.json"
+    },
+    {
+      "id": "10078",
+      "year": "2023",
+      "title": "Design considerations for vision and motion",
+      "topics": [
+        "Accessibility & Inclusion",
+        "Design"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2023/10078/",
+      "dataFile": "videos/2023-10078.json"
+    },
+    {
       "id": "10153",
       "year": "2023",
       "title": "Unlock the power of grammatical agreement",
@@ -186,6 +186,60 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2023/10153/",
       "dataFile": "videos/2023-10153.json"
+    },
+    {
+      "id": "10034",
+      "year": "2022",
+      "title": "Design for Arabic",
+      "topics": [
+        "Accessibility & Inclusion",
+        "Design"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2022/10034/",
+      "dataFile": "videos/2022-10034.json"
+    },
+    {
+      "id": "10065",
+      "year": "2022",
+      "title": "Plug-in and play: Add Apple frameworks to your Unity game projects",
+      "topics": [
+        "Accessibility & Inclusion",
+        "Graphics & Games"
+      ],
+      "duration": "",
+      "hasCode": true,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2022/10065/",
+      "dataFile": "videos/2022-10065.json"
+    },
+    {
+      "id": "10107",
+      "year": "2022",
+      "title": "Get it right (to left)",
+      "topics": [
+        "Accessibility & Inclusion"
+      ],
+      "duration": "",
+      "hasCode": true,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2022/10107/",
+      "dataFile": "videos/2022-10107.json"
+    },
+    {
+      "id": "10110",
+      "year": "2022",
+      "title": "Build global apps: Localization by example",
+      "topics": [
+        "Accessibility & Inclusion"
+      ],
+      "duration": "",
+      "hasCode": true,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2022/10110/",
+      "dataFile": "videos/2022-10110.json"
     },
     {
       "id": "10151",
@@ -200,19 +254,6 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2022/10151/",
       "dataFile": "videos/2022-10151.json"
-    },
-    {
-      "id": "10110",
-      "year": "2022",
-      "title": "Build global apps: Localization by example",
-      "topics": [
-        "Accessibility & Inclusion"
-      ],
-      "duration": "",
-      "hasCode": true,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2022/10110/",
-      "dataFile": "videos/2022-10110.json"
     },
     {
       "id": "10152",
@@ -230,18 +271,18 @@
       "dataFile": "videos/2022-10152.json"
     },
     {
-      "id": "10034",
+      "id": "10153",
       "year": "2022",
-      "title": "Design for Arabic",
+      "title": "What's new in web accessibility",
       "topics": [
         "Accessibility & Inclusion",
-        "Design"
+        "Essentials"
       ],
       "duration": "",
-      "hasCode": false,
+      "hasCode": true,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2022/10034/",
-      "dataFile": "videos/2022-10034.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2022/10153/",
+      "dataFile": "videos/2022-10153.json"
     },
     {
       "id": "110441",
@@ -258,73 +299,43 @@
       "dataFile": "videos/2022-110441.json"
     },
     {
-      "id": "10107",
-      "year": "2022",
-      "title": "Get it right (to left)",
+      "id": "10119",
+      "year": "2021",
+      "title": "SwiftUI Accessibility: Beyond the basics",
       "topics": [
         "Accessibility & Inclusion"
       ],
       "duration": "",
       "hasCode": true,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2022/10107/",
-      "dataFile": "videos/2022-10107.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2021/10119/",
+      "dataFile": "videos/2021-10119.json"
     },
     {
-      "id": "10065",
-      "year": "2022",
-      "title": "Plug-in and play: Add Apple frameworks to your Unity game projects",
+      "id": "10120",
+      "year": "2021",
+      "title": "Support Full Keyboard Access in your iOS app",
       "topics": [
-        "Accessibility & Inclusion",
-        "Graphics & Games"
+        "Accessibility & Inclusion"
       ],
       "duration": "",
       "hasCode": true,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2022/10065/",
-      "dataFile": "videos/2022-10065.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2021/10120/",
+      "dataFile": "videos/2021-10120.json"
     },
     {
-      "id": "10153",
-      "year": "2022",
-      "title": "What's new in web accessibility",
+      "id": "10121",
+      "year": "2021",
+      "title": "Tailor the VoiceOver experience in your data-rich apps",
       "topics": [
-        "Accessibility & Inclusion",
-        "Essentials"
+        "Accessibility & Inclusion"
       ],
       "duration": "",
       "hasCode": true,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2022/10153/",
-      "dataFile": "videos/2022-10153.json"
-    },
-    {
-      "id": "10308",
-      "year": "2021",
-      "title": "Accessibility by design: An Apple Watch for everyone",
-      "topics": [
-        "Accessibility & Inclusion",
-        "Design"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2021/10308/",
-      "dataFile": "videos/2021-10308.json"
-    },
-    {
-      "id": "110142",
-      "year": "2021",
-      "title": "Accessibility by design: An Apple Watch for everyone (ASL)",
-      "topics": [
-        "Accessibility & Inclusion",
-        "Design"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2021/110142/",
-      "dataFile": "videos/2021-110142.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2021/10121/",
+      "dataFile": "videos/2021-10121.json"
     },
     {
       "id": "10122",
@@ -338,32 +349,6 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2021/10122/",
       "dataFile": "videos/2021-10122.json"
-    },
-    {
-      "id": "10223",
-      "year": "2021",
-      "title": "Create accessible experiences for watchOS",
-      "topics": [
-        "Accessibility & Inclusion"
-      ],
-      "duration": "",
-      "hasCode": true,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2021/10223/",
-      "dataFile": "videos/2021-10223.json"
-    },
-    {
-      "id": "10318",
-      "year": "2021",
-      "title": "Developer spotlight: Accessibility",
-      "topics": [
-        "Accessibility & Inclusion"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2021/10318/",
-      "dataFile": "videos/2021-10318.json"
     },
     {
       "id": "10220",
@@ -394,43 +379,30 @@
       "dataFile": "videos/2021-10221.json"
     },
     {
-      "id": "10120",
+      "id": "10223",
       "year": "2021",
-      "title": "Support Full Keyboard Access in your iOS app",
+      "title": "Create accessible experiences for watchOS",
       "topics": [
         "Accessibility & Inclusion"
       ],
       "duration": "",
       "hasCode": true,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2021/10120/",
-      "dataFile": "videos/2021-10120.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2021/10223/",
+      "dataFile": "videos/2021-10223.json"
     },
     {
-      "id": "10119",
+      "id": "10259",
       "year": "2021",
-      "title": "SwiftUI Accessibility: Beyond the basics",
+      "title": "Your guide to keyboard layout",
       "topics": [
         "Accessibility & Inclusion"
       ],
       "duration": "",
       "hasCode": true,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2021/10119/",
-      "dataFile": "videos/2021-10119.json"
-    },
-    {
-      "id": "10121",
-      "year": "2021",
-      "title": "Tailor the VoiceOver experience in your data-rich apps",
-      "topics": [
-        "Accessibility & Inclusion"
-      ],
-      "duration": "",
-      "hasCode": true,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2021/10121/",
-      "dataFile": "videos/2021-10121.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2021/10259/",
+      "dataFile": "videos/2021-10259.json"
     },
     {
       "id": "10275",
@@ -464,43 +436,45 @@
       "dataFile": "videos/2021-10304.json"
     },
     {
-      "id": "10259",
+      "id": "10308",
       "year": "2021",
-      "title": "Your guide to keyboard layout",
+      "title": "Accessibility by design: An Apple Watch for everyone",
       "topics": [
-        "Accessibility & Inclusion"
+        "Accessibility & Inclusion",
+        "Design"
       ],
       "duration": "",
-      "hasCode": true,
+      "hasCode": false,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2021/10259/",
-      "dataFile": "videos/2021-10259.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2021/10308/",
+      "dataFile": "videos/2021-10308.json"
     },
     {
-      "id": "10970",
-      "year": "2020",
-      "title": "A conversation with Lisa Jackson and former Attorney General Eric Holder",
+      "id": "10318",
+      "year": "2021",
+      "title": "Developer spotlight: Accessibility",
       "topics": [
         "Accessibility & Inclusion"
       ],
       "duration": "",
       "hasCode": false,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2020/10970/",
-      "dataFile": "videos/2020-10970.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2021/10318/",
+      "dataFile": "videos/2021-10318.json"
     },
     {
-      "id": "10117",
-      "year": "2020",
-      "title": "Accessibility design for Mac Catalyst",
+      "id": "110142",
+      "year": "2021",
+      "title": "Accessibility by design: An Apple Watch for everyone (ASL)",
       "topics": [
-        "Accessibility & Inclusion"
+        "Accessibility & Inclusion",
+        "Design"
       ],
       "duration": "",
-      "hasCode": true,
+      "hasCode": false,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2020/10117/",
-      "dataFile": "videos/2020-10117.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2021/110142/",
+      "dataFile": "videos/2021-110142.json"
     },
     {
       "id": "10019",
@@ -517,18 +491,57 @@
       "dataFile": "videos/2020-10019.json"
     },
     {
-      "id": "10219",
+      "id": "10020",
       "year": "2020",
-      "title": "Build localization-friendly layouts using Xcode",
+      "title": "Make your app visually accessible",
       "topics": [
         "Accessibility & Inclusion",
-        "Developer Tools"
+        "Design"
       ],
       "duration": "",
-      "hasCode": false,
+      "hasCode": true,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2020/10219/",
-      "dataFile": "videos/2020-10219.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2020/10020/",
+      "dataFile": "videos/2020-10020.json"
+    },
+    {
+      "id": "10022",
+      "year": "2020",
+      "title": "Create a seamless speech experience in your apps",
+      "topics": [
+        "Accessibility & Inclusion"
+      ],
+      "duration": "",
+      "hasCode": true,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2020/10022/",
+      "dataFile": "videos/2020-10022.json"
+    },
+    {
+      "id": "10116",
+      "year": "2020",
+      "title": "VoiceOver efficiency with custom rotors",
+      "topics": [
+        "Accessibility & Inclusion"
+      ],
+      "duration": "",
+      "hasCode": true,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2020/10116/",
+      "dataFile": "videos/2020-10116.json"
+    },
+    {
+      "id": "10117",
+      "year": "2020",
+      "title": "Accessibility design for Mac Catalyst",
+      "topics": [
+        "Accessibility & Inclusion"
+      ],
+      "duration": "",
+      "hasCode": true,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2020/10117/",
+      "dataFile": "videos/2020-10117.json"
     },
     {
       "id": "10140",
@@ -545,19 +558,6 @@
       "dataFile": "videos/2020-10140.json"
     },
     {
-      "id": "10022",
-      "year": "2020",
-      "title": "Create a seamless speech experience in your apps",
-      "topics": [
-        "Accessibility & Inclusion"
-      ],
-      "duration": "",
-      "hasCode": true,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2020/10022/",
-      "dataFile": "videos/2020-10022.json"
-    },
-    {
       "id": "10160",
       "year": "2020",
       "title": "Formatters: Make data human-friendly",
@@ -569,33 +569,6 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2020/10160/",
       "dataFile": "videos/2020-10160.json"
-    },
-    {
-      "id": "10020",
-      "year": "2020",
-      "title": "Make your app visually accessible",
-      "topics": [
-        "Accessibility & Inclusion",
-        "Design"
-      ],
-      "duration": "",
-      "hasCode": true,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2020/10020/",
-      "dataFile": "videos/2020-10020.json"
-    },
-    {
-      "id": "10681",
-      "year": "2020",
-      "title": "Swan's Quest, Chapter 1: Voices in the dark",
-      "topics": [
-        "Accessibility & Inclusion"
-      ],
-      "duration": "",
-      "hasCode": true,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2020/10681/",
-      "dataFile": "videos/2020-10681.json"
     },
     {
       "id": "10169",
@@ -611,17 +584,44 @@
       "dataFile": "videos/2020-10169.json"
     },
     {
-      "id": "10116",
+      "id": "10219",
       "year": "2020",
-      "title": "VoiceOver efficiency with custom rotors",
+      "title": "Build localization-friendly layouts using Xcode",
+      "topics": [
+        "Accessibility & Inclusion",
+        "Developer Tools"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2020/10219/",
+      "dataFile": "videos/2020-10219.json"
+    },
+    {
+      "id": "10681",
+      "year": "2020",
+      "title": "Swan's Quest, Chapter 1: Voices in the dark",
       "topics": [
         "Accessibility & Inclusion"
       ],
       "duration": "",
       "hasCode": true,
       "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2020/10116/",
-      "dataFile": "videos/2020-10116.json"
+      "url": "https://developer.apple.com/videos/play/wwdc2020/10681/",
+      "dataFile": "videos/2020-10681.json"
+    },
+    {
+      "id": "10970",
+      "year": "2020",
+      "title": "A conversation with Lisa Jackson and former Attorney General Eric Holder",
+      "topics": [
+        "Accessibility & Inclusion"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2020/10970/",
+      "dataFile": "videos/2020-10970.json"
     },
     {
       "id": "238",
@@ -635,72 +635,6 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2019/238/",
       "dataFile": "videos/2019-238.json"
-    },
-    {
-      "id": "257",
-      "year": "2019",
-      "title": "Accessibility Inspector",
-      "topics": [
-        "Accessibility & Inclusion",
-        "Developer Tools"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2019/257/",
-      "dataFile": "videos/2019-257.json"
-    },
-    {
-      "id": "248",
-      "year": "2019",
-      "title": "Creating an Accessible Reading Experience",
-      "topics": [
-        "Accessibility & Inclusion"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2019/248/",
-      "dataFile": "videos/2019-248.json"
-    },
-    {
-      "id": "403",
-      "year": "2019",
-      "title": "Creating Great Localized Experiences with Xcode 11",
-      "topics": [
-        "Accessibility & Inclusion"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2019/403/",
-      "dataFile": "videos/2019-403.json"
-    },
-    {
-      "id": "261",
-      "year": "2019",
-      "title": "Large Content Viewer - Ensuring Readability for Everyone",
-      "topics": [
-        "Accessibility & Inclusion"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2019/261/",
-      "dataFile": "videos/2019-261.json"
-    },
-    {
-      "id": "250",
-      "year": "2019",
-      "title": "Making Apps More Accessible With Custom Actions",
-      "topics": [
-        "Accessibility & Inclusion"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2019/250/",
-      "dataFile": "videos/2019-250.json"
     },
     {
       "id": "244",
@@ -717,6 +651,32 @@
       "dataFile": "videos/2019-244.json"
     },
     {
+      "id": "248",
+      "year": "2019",
+      "title": "Creating an Accessible Reading Experience",
+      "topics": [
+        "Accessibility & Inclusion"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2019/248/",
+      "dataFile": "videos/2019-248.json"
+    },
+    {
+      "id": "250",
+      "year": "2019",
+      "title": "Making Apps More Accessible With Custom Actions",
+      "topics": [
+        "Accessibility & Inclusion"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2019/250/",
+      "dataFile": "videos/2019-250.json"
+    },
+    {
       "id": "254",
       "year": "2019",
       "title": "Writing Great Accessibility Labels",
@@ -728,6 +688,46 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2019/254/",
       "dataFile": "videos/2019-254.json"
+    },
+    {
+      "id": "257",
+      "year": "2019",
+      "title": "Accessibility Inspector",
+      "topics": [
+        "Accessibility & Inclusion",
+        "Developer Tools"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2019/257/",
+      "dataFile": "videos/2019-257.json"
+    },
+    {
+      "id": "261",
+      "year": "2019",
+      "title": "Large Content Viewer - Ensuring Readability for Everyone",
+      "topics": [
+        "Accessibility & Inclusion"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2019/261/",
+      "dataFile": "videos/2019-261.json"
+    },
+    {
+      "id": "403",
+      "year": "2019",
+      "title": "Creating Great Localized Experiences with Xcode 11",
+      "topics": [
+        "Accessibility & Inclusion"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2019/403/",
+      "dataFile": "videos/2019-403.json"
     },
     {
       "id": "230",
@@ -756,6 +756,19 @@
       "dataFile": "videos/2017-110.json"
     },
     {
+      "id": "248",
+      "year": "2017",
+      "title": "Localization Best Practices on tvOS",
+      "topics": [
+        "Accessibility & Inclusion"
+      ],
+      "duration": "",
+      "hasCode": false,
+      "hasTranscript": true,
+      "url": "https://developer.apple.com/videos/play/wwdc2017/248/",
+      "dataFile": "videos/2017-248.json"
+    },
+    {
       "id": "819",
       "year": "2017",
       "title": "Designing for a Global Audience",
@@ -768,19 +781,6 @@
       "hasTranscript": true,
       "url": "https://developer.apple.com/videos/play/wwdc2017/819/",
       "dataFile": "videos/2017-819.json"
-    },
-    {
-      "id": "248",
-      "year": "2017",
-      "title": "Localization Best Practices on tvOS",
-      "topics": [
-        "Accessibility & Inclusion"
-      ],
-      "duration": "",
-      "hasCode": false,
-      "hasTranscript": true,
-      "url": "https://developer.apple.com/videos/play/wwdc2017/248/",
-      "dataFile": "videos/2017-248.json"
     }
   ]
 }

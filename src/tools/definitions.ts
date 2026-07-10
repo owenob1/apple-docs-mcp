@@ -328,7 +328,7 @@ export const toolDefinitions: Tool[] = [
       properties: {
         year: {
           type: 'string',
-          description: 'WWDC year ("2025", "2024", etc.) or "all". Available: 2020-2025. Example: "2025" for latest.',
+          description: 'WWDC year ("2026", "2025", etc.) or "all". Available: 2014-2026. Example: "2026" for latest.',
         },
         topic: {
           type: 'string',
