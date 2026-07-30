@@ -1,68 +1,77 @@
-# Apple Docs MCP - Apple Developer Documentation Model Context Protocol Server
+# Apple Docs MCP — Apple Developer Documentation MCP Server
 
-[![npm version](https://badge.fury.io/js/@kimsungwhee%2Fapple-docs-mcp.svg)](https://badge.fury.io/js/@kimsungwhee%2Fapple-docs-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-Apple Developer Documentation MCP Server - Access Apple's official developer docs, frameworks, APIs, SwiftUI, UIKit, and WWDC videos through Model Context Protocol. Search iOS, macOS, watchOS, tvOS, and visionOS documentation with AI-powered natural language queries. Get instant access to Swift/Objective-C code examples, API references, and technical guides directly in Claude, Cursor, or any MCP-compatible AI assistant.
+MCP server for Apple's developer documentation. Search iOS, iPadOS, macOS, watchOS, tvOS and visionOS docs, browse framework APIs, and search 1,404 WWDC sessions (2014–2026) with full transcripts and code examples — from Claude Code, Claude Desktop, Cursor, or any MCP-compatible client.
 
-**English** | [日本語](README.ja.md) | [한국어](README.ko.md) | [简体中文](README.zh-CN.md)
+> **This is a fork of [kimsungwhee/apple-docs-mcp](https://github.com/kimsungwhee/apple-docs-mcp)** (MIT). It is **not published to npm** — install it by building from source (see [Installation](#-installation)). Changes vs upstream are listed in [Fork changes](#-fork-changes).
+
+Translations of the upstream README (now out of date relative to this fork): [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md)
+
+## 🔀 Fork changes
+
+| Change | Detail |
+|--------|--------|
+| **WWDC 2026 data** | All 138 WWDC26 sessions added — transcripts, code examples, topics, per-year index. Total is now 1,404 videos across 13 years. |
+| **Search rewritten** | `search_apple_docs` scraped Apple's search results page upstream, which stopped returning parseable HTML. It now calls Apple's internal JSON search API (`developer.apple.com/search/search_data.php`). `search-result-parser.ts` was deleted; `search-parser.ts` rewritten. |
+| **Regeneration script** | `scripts/generate-wwdc-data.ts` (`pnpm generate:wwdc`) refreshes bundled WWDC data for a given year or all years. |
+| **Tool annotations** | `title` and `readOnlyHint` on all 18 tool definitions so clients can reason about side effects. |
 
 ## ✨ Features
 
-- 🔍 **Smart Search**: Intelligent search across Apple Developer Documentation for SwiftUI, UIKit, Foundation, CoreData, ARKit, and more
-- 📚 **Complete Documentation Access**: Full access to Apple's JSON API for Swift, Objective-C, and framework documentation
-- 🔧 **Framework Index**: Browse hierarchical API structures for iOS, macOS, watchOS, tvOS, visionOS frameworks
-- 📋 **Technology Catalog**: Explore Apple technologies including SwiftUI, UIKit, Metal, Core ML, Vision, and ARKit
-- 📰 **Documentation Updates**: Track WWDC 2024/2025 announcements, iOS 26, macOS 26, and latest SDK releases
-- 🎯 **Technology Overviews**: Comprehensive guides for Swift, SwiftUI, UIKit, and all Apple development platforms
-- 💻 **Sample Code Library**: Swift and Objective-C code examples for iOS, macOS, and cross-platform development
-- 🎥 **WWDC Video Library**: Search WWDC 2014-2025 sessions with transcripts, Swift/SwiftUI code examples, and resources
-- 🔗 **Related APIs Discovery**: Find SwiftUI views, UIKit controllers, and framework-specific API relationships
-- 📊 **Platform Compatibility**: iOS 13+, macOS 10.15+, watchOS 6+, tvOS 13+, visionOS compatibility analysis
-- ⚡ **High Performance**: Optimized for Xcode, Swift Playgrounds, and AI-powered development environments
-- 🔄 **Smart UserAgent Pool**: Intelligent UserAgent rotation system with automatic failure recovery and performance monitoring
-- 🌐 **Multi-Platform**: Complete iOS, iPadOS, macOS, watchOS, tvOS, and visionOS documentation support
-- 🏷️ **Beta & Status Tracking**: iOS 26 beta APIs, deprecated UIKit methods, new SwiftUI features tracking
+- 🔍 **Search** — Apple's JSON search API across frameworks, APIs, guides and sample code
+- 📚 **Full documentation content** — Apple's JSON documentation API for Swift and Objective-C symbols
+- 🔧 **Framework symbol search** — wildcard/type-filtered symbol lookup within a framework
+- 📋 **Technology catalog** — browse every Apple framework by category, with beta status
+- 📰 **Documentation updates** — WWDC announcements, SDK releases, release notes
+- 🎯 **Technology overviews** — Apple's guides and architectural overviews
+- 💻 **Sample code library** — Apple's complete sample projects
+- 🎥 **WWDC library, fully offline** — 1,404 sessions (2014–2026) with transcripts, code and resources bundled in the repo
+- 🔗 **Relationship analysis** — related APIs, similar/replacement APIs, batch reference resolution
+- 📊 **Platform compatibility** — deployment targets, deprecations, per-platform availability
+- 🔄 **UserAgent pool** — rotation with failure recovery, to keep Apple's endpoints reliable
+- ⚡ **In-memory caching** — per-content-type TTLs (see [Caching strategy](#-caching-strategy))
 
 ## 🚀 Quick Start
 
-### Claude Desktop (Recommended)
+There is no npm package for this fork, so build it once and point your client at the built entry point.
 
-Add this to your Claude Desktop configuration:
+```bash
+git clone https://github.com/owenob1/apple-docs-mcp.git
+cd apple-docs-mcp
+pnpm install && pnpm run build   # or: npm install && npm run build
+pwd                              # copy this path — you need it below
+```
 
-**macOS**: `~/Library/Application Support/Claude/claude_desktop_config.json`  
+`pnpm run build` compiles TypeScript to `dist/` **and copies `data/` into `dist/data/`**, which is where the WWDC data is read from at runtime. Skipping the build leaves you with no `dist/index.js`.
+
+### Claude Code
+
+```bash
+claude mcp add apple-docs -- node /absolute/path/to/apple-docs-mcp/dist/index.js
+```
+
+### Claude Desktop
+
+**macOS**: `~/Library/Application Support/Claude/claude_desktop_config.json`
 **Windows**: `%APPDATA%\Claude\claude_desktop_config.json`
 
 ```json
 {
   "mcpServers": {
     "apple-docs": {
-      "command": "npx",
-      "args": ["-y", "@kimsungwhee/apple-docs-mcp"]
+      "command": "node",
+      "args": ["/absolute/path/to/apple-docs-mcp/dist/index.js"]
     }
   }
 }
 ```
 
-> **Note**: If you encounter issues with an old version being used, add `@latest` to force the latest version:
-> ```json
-> "args": ["-y", "@kimsungwhee/apple-docs-mcp@latest"]
-> ```
+Restart the client and start asking about Apple APIs.
 
-Restart Claude Desktop and start asking about Apple APIs!
+> **Why not `npx`?** `dist/` is gitignored and there is no `prepare` script, so `npx github:owenob1/apple-docs-mcp` installs nothing runnable. `npx @kimsungwhee/apple-docs-mcp` works, but that is **upstream's** package — no WWDC26 data and no search fix.
 
 ## 📦 Installation
-
-<details>
-<summary><strong>📱 Claude Code</strong></summary>
-
-```bash
-claude mcp add apple-docs -- npx -y @kimsungwhee/apple-docs-mcp@latest
-```
-
-[📖 Claude Code MCP docs](https://docs.anthropic.com/en/docs/claude-code/mcp)
-
-</details>
 
 <details>
 <summary><strong>🖱️ Cursor</strong></summary>
@@ -75,8 +84,8 @@ claude mcp add apple-docs -- npx -y @kimsungwhee/apple-docs-mcp@latest
 {
   "mcpServers": {
     "apple-docs": {
-      "command": "npx",
-      "args": ["-y", "@kimsungwhee/apple-docs-mcp"]
+      "command": "node",
+      "args": ["/absolute/path/to/apple-docs-mcp/dist/index.js"]
     }
   }
 }
@@ -89,16 +98,14 @@ claude mcp add apple-docs -- npx -y @kimsungwhee/apple-docs-mcp@latest
 <details>
 <summary><strong>🔷 VS Code</strong></summary>
 
-Add to your VS Code MCP config:
-
 ```json
 {
   "mcp": {
     "servers": {
       "apple-docs": {
         "type": "stdio",
-        "command": "npx",
-        "args": ["-y", "@kimsungwhee/apple-docs-mcp"]
+        "command": "node",
+        "args": ["/absolute/path/to/apple-docs-mcp/dist/index.js"]
       }
     }
   }
@@ -112,14 +119,12 @@ Add to your VS Code MCP config:
 <details>
 <summary><strong>🌊 Windsurf</strong></summary>
 
-Add to your Windsurf MCP config:
-
 ```json
 {
   "mcpServers": {
     "apple-docs": {
-      "command": "npx",
-      "args": ["-y", "@kimsungwhee/apple-docs-mcp"]
+      "command": "node",
+      "args": ["/absolute/path/to/apple-docs-mcp/dist/index.js"]
     }
   }
 }
@@ -139,8 +144,8 @@ Add to your Zed `settings.json`:
   "context_servers": {
     "Apple Docs": {
       "command": {
-        "path": "npx",
-        "args": ["-y", "@kimsungwhee/apple-docs-mcp"]
+        "path": "node",
+        "args": ["/absolute/path/to/apple-docs-mcp/dist/index.js"]
       },
       "settings": {}
     }
@@ -155,18 +160,14 @@ Add to your Zed `settings.json`:
 <details>
 <summary><strong>🔧 Cline</strong></summary>
 
-**Via Marketplace**:
-1. Open Cline → Menu (☰) → MCP Servers → Marketplace
-2. Search "Apple Docs MCP" → Install
-
-**Via Config**: Add to `cline_mcp_settings.json`:
+Add to `cline_mcp_settings.json`:
 
 ```json
 {
   "mcpServers": {
     "apple-docs": {
-      "command": "npx",
-      "args": ["-y", "@kimsungwhee/apple-docs-mcp"],
+      "command": "node",
+      "args": ["/absolute/path/to/apple-docs-mcp/dist/index.js"],
       "disabled": false,
       "autoApprove": []
     }
@@ -177,38 +178,16 @@ Add to your Zed `settings.json`:
 </details>
 
 <details>
-<summary><strong> Amazon A Developer CLI</strong></summary>
+<summary><strong>🪟 Windows paths</strong></summary>
 
-**Via Config File**: Add to `~/.aws/amazonq/mcp.json`:
-
-```json
-{
-  "mcpServers": {
-    "apple-docs": {
-      "command": "npx",
-      "args": ["-y", "@kimsungwhee/apple-docs-mcp"]
-    }
-  }
-}
-```
-
-[📖 Amazon A Developer CLI MCP docs](https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/qdev-mcp.html)
-
-</details>
-
-<details>
-<summary><strong>🪟 Windows</strong></summary>
-
-For Windows systems, use:
+Use a full Windows path with escaped separators:
 
 ```json
 {
   "mcpServers": {
     "apple-docs": {
-      "command": "cmd",
-      "args": ["/c", "npx", "-y", "@kimsungwhee/apple-docs-mcp"],
-      "disabled": false,
-      "autoApprove": []
+      "command": "node",
+      "args": ["C:\\Users\\you\\apple-docs-mcp\\dist\\index.js"]
     }
   }
 }
@@ -217,45 +196,32 @@ For Windows systems, use:
 </details>
 
 <details>
-<summary><strong>⚙️ Advanced Installation</strong></summary>
+<summary><strong>📡 Amazon Q Developer CLI</strong></summary>
 
-**Global Installation**:
-```bash
-# Using pnpm (recommended)
-pnpm add -g @kimsungwhee/apple-docs-mcp
+Add to `~/.aws/amazonq/mcp.json`:
 
-# Using npm
-npm install -g @kimsungwhee/apple-docs-mcp
+```json
+{
+  "mcpServers": {
+    "apple-docs": {
+      "command": "node",
+      "args": ["/absolute/path/to/apple-docs-mcp/dist/index.js"]
+    }
+  }
+}
 ```
 
-**Direct Usage**:
-```bash
-npx @kimsungwhee/apple-docs-mcp --help
-```
-
-**Development Setup**:
-```bash
-git clone https://github.com/kimsungwhee/apple-docs-mcp.git
-cd apple-docs-mcp
-
-# Using pnpm (recommended)
-pnpm install && pnpm run build
-
-# Using npm
-npm install && npm run build
-```
+[📖 Amazon Q Developer CLI MCP docs](https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/qdev-mcp.html)
 
 </details>
 
 ## 💬 Usage Examples
 
-### 🔍 Smart Search
+### 🔍 Search
 ```
 "Search for SwiftUI animations"
 "Find withAnimation API documentation"
-"Look up async/await patterns in Swift"
 "Show me UITableView delegate methods"
-"Search Core Data NSPersistentContainer examples"
 "Find AVFoundation video playback APIs"
 ```
 
@@ -264,18 +230,14 @@ npm install && npm run build
 "Get detailed information about the SwiftUI framework"
 "Show me withAnimation API with related APIs"
 "Get platform compatibility for SwiftData"
-"Access UIViewController documentation with similar APIs"
-"Show me NSManagedObjectContext documentation"
 "Get URLSession async/await methods"
 ```
 
 ### 🔧 Framework Exploration
 ```
-"Show me SwiftUI framework API index"
-"List all UIKit classes and methods"
+"Search UIKit symbols matching UIView*"
+"List all protocols in SwiftUI"
 "Browse ARKit framework structure"
-"Get WeatherKit API hierarchy"
-"Explore Core ML model loading APIs"
 "Show Vision framework image analysis APIs"
 ```
 
@@ -284,7 +246,7 @@ npm install && npm run build
 "Find APIs related to UIViewController"
 "Show me similar APIs to withAnimation"
 "Get all references from SwiftData documentation"
-"Discover alternatives to Core Data NSManagedObject"
+"Discover modern replacements for NSManagedObject patterns"
 ```
 
 ### 📋 Technology & Platform Analysis
@@ -299,260 +261,198 @@ npm install && npm run build
 ```
 "Show me the latest WWDC updates"
 "What's new in SwiftUI?"
-"Get technology updates for iOS"
 "Show me release notes for Xcode"
 "Find beta features in the latest updates"
 ```
 
-### 🎯 Technology Overviews
-```
-"Show me technology overviews for app design and UI"
-"Get comprehensive guides for games development"
-"Explore AI and machine learning overviews"
-"Show me iOS-specific technology guides"
-"Get data management technology overviews"
-```
-
-### 💻 Sample Code Library
+### 💻 Sample Code
 ```
 "Show SwiftUI sample code projects"
 "Find sample code for machine learning"
-"Get UIKit example projects"
 "Show featured WWDC sample code"
-"Find Core Data sample implementations"
-"Show only beta sample code projects"
 ```
 
 ### 🎥 WWDC Video Search
 ```
 "Search WWDC videos about SwiftUI"
-"Find WWDC sessions on machine learning"
-"Show me WWDC 2024 videos"
-"Search for async/await WWDC talks"
-"Find WWDC videos about Swift concurrency"
-"Show accessibility-focused WWDC sessions"
+"Show me WWDC 2026 videos"
+"Search WWDC transcripts for Swift concurrency"
+"Find code examples from WWDC sessions on SwiftData"
 ```
 
 ### 📺 WWDC Video Details
 ```
 "Get details for WWDC session 10176"
-"Show me the transcript for WWDC23 session on SwiftData"
-"Get code examples from WWDC video 10019"
-"Show resources from Vision Pro WWDC session"
-"Get transcript for 'Meet async/await in Swift' session"
+"Show me the transcript for the WWDC23 SwiftData session"
+"Show resources from the Vision Pro WWDC session"
+"Find WWDC sessions related to video 10019"
 ```
 
 ### 📋 WWDC Topics & Years
 ```
 "List all WWDC topics"
 "Show me Swift topic WWDC videos"
-"Get WWDC videos about developer tools"
-"List WWDC videos from 2023"
-"Show all SwiftUI and UI frameworks sessions"
-"Get machine learning WWDC content"
-```
-
-### 🛠️ Advanced Usage
-```
-"Find related APIs for @State with platform analysis"
-"Resolve all references from SwiftUI documentation"
-"Get platform compatibility analysis for Vision framework"
-"Find similar APIs to UIViewController with deep search"
+"List WWDC videos from 2026"
+"Which WWDC years are available and how many videos each?"
 ```
 
 ## 🛠️ Available Tools
 
-| Tool | Description | Key Features |
-|------|-------------|--------------|
-| `search_apple_docs` | Search Apple Developer Documentation | Official search API, find specific APIs, classes, methods |
-| `get_apple_doc_content` | Get detailed documentation content | JSON API access, optional enhanced analysis (related/similar APIs, platform compatibility) |
-| `list_technologies` | Browse all Apple technologies | Category filtering, language support, beta status |
-| `search_framework_symbols` | Search symbols in specific framework | Classes, structs, protocols, wildcard patterns, type filtering |
-| `get_related_apis` | Find related APIs | Inheritance, conformance, "See Also" relationships |
-| `resolve_references_batch` | Batch resolve API references | Extract and resolve all references from documentation |
-| `get_platform_compatibility` | Platform compatibility analysis | Version support, beta status, deprecation info |
-| `find_similar_apis` | Discover similar APIs | Apple's official recommendations, topic groupings |
-| `get_documentation_updates` | Track Apple documentation updates | WWDC announcements, technology updates, release notes |
-| `get_technology_overviews` | Get technology overviews and guides | Comprehensive guides, hierarchical navigation, platform filtering |
-| `get_sample_code` | Browse Apple sample code projects | Framework filtering (with limitations), keyword search, beta status |
-| `search_wwdc_videos` | Search WWDC video sessions | Keyword search, topic/year filtering, session metadata |
-| `get_wwdc_video_details` | Get WWDC video details with transcript | Full transcripts, code examples, resources, platform info |
-| `list_wwdc_topics` | List all available WWDC topics | 19 topic categories from Swift to Spatial Computing |
-| `list_wwdc_years` | List all available WWDC years | Conference years with video counts |
+18 tools, all read-only.
 
-## 🏗️ Technical Architecture for Apple Developer Documentation Access
+| Tool | Description |
+|------|-------------|
+| `search_apple_docs` | Search Apple Developer Documentation for APIs, frameworks, guides and samples |
+| `get_apple_doc_content` | Full content of a documentation page, with optional related/similar API and platform analysis |
+| `list_technologies` | Browse all Apple technologies and frameworks by category, with beta status |
+| `search_framework_symbols` | Search symbols within one framework — classes, structs, protocols, wildcards, type filters |
+| `get_related_apis` | Inheritance, protocol conformances, and Apple's "See Also" relationships |
+| `resolve_references_batch` | Resolve every type and API referenced by a documentation page |
+| `get_platform_compatibility` | Deployment targets, deprecations, per-platform availability |
+| `find_similar_apis` | Alternatives, modern replacements for deprecated APIs, platform-specific variants |
+| `get_documentation_updates` | WWDC announcements, framework updates, release notes |
+| `get_technology_overviews` | Apple's guides, architectural overviews and best-practice docs |
+| `get_sample_code` | Browse Apple's complete sample projects |
+| `list_wwdc_videos` | Browse WWDC sessions with topic/year filtering |
+| `search_wwdc_content` | Full-text search across all WWDC transcripts and code examples |
+| `get_wwdc_video` | Complete session content — full transcript, code, resources |
+| `get_wwdc_code_examples` | Browse code examples extracted from WWDC sessions |
+| `browse_wwdc_topics` | List WWDC topic categories and their IDs (use before topic filtering) |
+| `find_related_wwdc_videos` | Prerequisite, follow-up and thematically similar sessions for a given video |
+| `list_wwdc_years` | Available WWDC years with video counts and statistics |
+
+## 🏗️ Architecture
 
 ```
 apple-docs-mcp/
-├── 🔧 src/
-│   ├── index.ts                      # MCP server entry point with all tools
-│   ├── tools/                        # MCP tool implementations
-│   │   ├── search-parser.ts          # HTML search result parsing
-│   │   ├── doc-fetcher.ts            # JSON API documentation fetching
-│   │   ├── list-technologies.ts      # Technology catalog handling
-│   │   ├── get-documentation-updates.ts # Documentation updates tracking
-│   │   ├── get-technology-overviews.ts # Technology overviews and guides
-│   │   ├── get-sample-code.ts        # Sample code library browser
-│   │   ├── get-framework-index.ts    # Framework structure indexing
-│   │   ├── get-related-apis.ts       # Related API discovery
-│   │   ├── resolve-references-batch.ts # Batch reference resolution
-│   │   ├── get-platform-compatibility.ts # Platform analysis
-│   │   ├── find-similar-apis.ts      # Similar API recommendations
-│   │   └── wwdc/                     # WWDC video tools
-│   │       ├── wwdc-handlers.ts      # WWDC tool handlers
-│   │       ├── content-extractor.ts  # Video content extraction
-│   │       ├── topics-extractor.ts   # Topic listing
+├── src/
+│   ├── index.ts                        # MCP server entry point
+│   ├── tools/
+│   │   ├── definitions.ts              # Tool definitions + annotations
+│   │   ├── handlers.ts                 # Tool dispatch
+│   │   ├── search-parser.ts            # Apple JSON search API client + parsing
+│   │   ├── doc-fetcher.ts              # JSON documentation API fetching
+│   │   ├── doc-formatter.ts            # Documentation → markdown formatting
+│   │   ├── search-framework-symbols.ts # Framework symbol search
+│   │   ├── list-technologies.ts        # Technology catalog
+│   │   ├── get-documentation-updates.ts
+│   │   ├── get-technology-overviews.ts
+│   │   ├── get-sample-code.ts
+│   │   ├── get-related-apis.ts
+│   │   ├── resolve-references-batch.ts
+│   │   ├── get-platform-compatibility.ts
+│   │   ├── find-similar-apis.ts
+│   │   ├── tools-guide.ts              # Tool selection guidance for clients
+│   │   └── wwdc/
+│   │       ├── wwdc-handlers.ts        # WWDC tool handlers
+│   │       ├── content-extractor.ts    # Transcript/code extraction
+│   │       ├── topics-extractor.ts     # Topic listing
 │   │       └── video-list-extractor.ts # Video list parsing
-│   └── utils/                        # Utility functions and helpers
-│       ├── cache.ts                  # Memory cache with TTL support
-│       ├── constants.ts              # Application constants and URLs
-│       ├── error-handler.ts          # Error handling and validation
-│       ├── http-client.ts            # HTTP client with performance tracking
-│       ├── user-agent-pool.ts        # Smart UserAgent rotation system
-│       ├── http-headers-generator.ts # Dynamic browser headers generation
-│       └── url-converter.ts          # URL conversion utilities
-├── 📦 dist/                          # Compiled JavaScript
-├── 📄 package.json                   # Package configuration
-└── 📖 README.md                      # This file
+│   ├── schemas/                        # Zod schemas per tool
+│   ├── utils/
+│   │   ├── wwdc-data-source.ts         # Bundled WWDC data loader
+│   │   ├── wwdc-data-source-path.ts    # Resolves dist/data/wwdc
+│   │   ├── cache.ts / cache-warmer.ts / preloader.ts
+│   │   ├── http-client.ts              # HTTP client with performance tracking
+│   │   ├── user-agent-pool.ts          # UserAgent rotation
+│   │   ├── http-headers-generator.ts   # Dynamic browser headers
+│   │   ├── rate-limiter.ts / error-handler.ts / logger.ts
+│   │   └── framework-mapper.ts / topic-mapper.ts / url-converter.ts
+│   └── types/
+├── data/wwdc/                          # Bundled WWDC data (copied to dist/ on build)
+├── scripts/generate-wwdc-data.ts       # WWDC data regeneration
+└── tests/                              # Jest tests
 ```
 
-### 🚀 Performance Features
+### 💾 Caching strategy
 
-- **Memory-Based Caching**: Custom cache implementation with automatic cleanup and TTL support
-- **Smart UserAgent Pool**: Intelligent rotation system with automatic failure recovery and performance monitoring
-- **Dynamic Headers**: Realistic browser headers generation (Accept, Accept-Language, User-Agent)
-- **Smart Search**: Official Apple search API with enhanced result formatting
-- **Enhanced Analysis**: Optional related APIs, platform compatibility, and similarity analysis
-- **Error Resilience**: Graceful degradation with comprehensive error handling
-- **Type Safety**: Full TypeScript with Zod v4.0.5 runtime validation
-- **Latest Dependencies**: MCP SDK v1.15.1, optimized package footprint
-
-### 💾 Caching Strategy
-
-| Content Type | Cache Duration | Cache Size | Reason |
-|--------------|----------------|------------|--------|
-| API Documentation | 30 minutes | 500 entries | Frequently accessed, moderate updates |
-| Search Results | 10 minutes | 200 entries | Dynamic content, user-specific |
-| Framework Indexes | 1 hour | 100 entries | Stable structure, less frequent changes |
-| Technologies List | 2 hours | 50 entries | Rarely changes, large content |
-| Documentation Updates | 30 minutes | 100 entries | Regular updates, WWDC announcements |
+| Content Type | Cache Duration | Cache Size |
+|--------------|----------------|------------|
+| API documentation | 30 minutes | 500 entries |
+| Search results | 10 minutes | 200 entries |
+| Framework indexes | 1 hour | 100 entries |
+| Technologies list | 2 hours | 50 entries |
+| Documentation updates | 30 minutes | 100 entries |
 
 ## 📦 WWDC Data
 
-All WWDC video data (2014-2025) is **bundled directly in the npm package**, providing:
+All WWDC video data lives in `data/wwdc/` in this repo and is copied into `dist/data/` at build time — no network calls, no rate limits, works offline.
 
-- ✅ **Zero network latency** - No API calls needed for WWDC content
-- ✅ **100% offline access** - Works without internet connection
-- ✅ **No rate limits** - Unlimited WWDC searches and browsing
-- ✅ **Instant responses** - All data is locally available
+- 📹 **1,404 sessions** with transcripts and extracted code examples
+- 📅 **13 years** — 2014 through 2026
+- 🏷️ **19 topic categories**
+- 💾 **~38 MB** of JSON
 
-The package includes:
-- 📹 **1,260+ WWDC session videos** with full transcripts
-- 🏷️ **20 topic categories** for organized browsing
-- 📅 **13 years of content** (2012-2025)
-- 💾 **35MB of optimized JSON data**
+Per-year counts: 2014 (6), 2015 (10), 2016 (16), 2017 (36), 2018 (18), 2019 (153), 2020 (209), 2021 (207), 2022 (185), 2023 (181), 2024 (123), 2025 (122), 2026 (138).
 
-> **Note**: Keep your package updated to get the latest WWDC content additions.
+Regenerate after a new conference:
+
+```bash
+pnpm generate:wwdc --year 2027    # one year (defaults to 2026)
+pnpm generate:wwdc:all            # every year
+pnpm generate:wwdc:dry            # dry run, no writes
+```
 
 ## ⚙️ Configuration
 
-### 🔄 UserAgent Pool Configuration
+### UserAgent pool
 
-The MCP server includes an intelligent UserAgent rotation system to improve API reliability:
-
-#### Environment Variables
-
-| Variable | Description | Default | Example |
-|----------|-------------|---------|---------|
-| `USER_AGENT_ROTATION_ENABLED` | Enable/disable rotation | `true` | `true` |
-| `USER_AGENT_POOL_STRATEGY` | Rotation strategy | `random` | `smart` |
-| `USER_AGENT_MAX_RETRIES` | Max retry attempts | `3` | `5` |
-| `USER_AGENT_POOL_CONFIG` | Custom pool config (JSON) | Built-in agents | See below |
-
-#### Custom Pool Configuration
+| Variable | Description | Default |
+|----------|-------------|---------|
+| `USER_AGENT_ROTATION_ENABLED` | Enable/disable rotation | `true` |
+| `USER_AGENT_POOL_STRATEGY` | `random`, `sequential` or `smart` | `random` |
+| `USER_AGENT_MAX_RETRIES` | Max retry attempts | `3` |
+| `USER_AGENT_POOL_CONFIG` | Custom pool (JSON array) | Built-in agents |
 
 ```bash
-# Configure custom UserAgent pool
 export USER_AGENT_POOL_CONFIG='[
   {"userAgent": "MyApp/1.0 (compatible)", "weight": 3, "maxUsageCount": 1000},
   {"userAgent": "MyApp/2.0 (advanced)", "weight": 2, "maxUsageCount": 800}
 ]'
-
-# Set rotation strategy (random/sequential/smart)
 export USER_AGENT_POOL_STRATEGY=smart
-
-# Enable debugging
-export NODE_ENV=development
+export NODE_ENV=development   # verbose logging
 ```
 
-#### Available Strategies
+- **`random`** — fast random selection (best performance)
+- **`sequential`** — round-robin (predictable)
+- **`smart`** — success-rate weighted (best reliability)
 
-- **`random`**: Fast random selection (best performance)
-- **`sequential`**: Round-robin rotation (predictable order)
-- **`smart`**: Success rate optimization (best reliability)
-
-#### Built-in UserAgents
-
-The server includes 12+ pre-configured UserAgent strings covering:
-- Chrome (Mac Intel/Apple Silicon, Windows, Linux)
-- Firefox (Mac Intel/Apple Silicon, Windows, Linux)
-- Safari (Mac Intel/Apple Silicon, latest versions)
-- Edge (Windows, Mac Intel/Apple Silicon)
+Built-in agents cover Chrome, Firefox, Safari and Edge across macOS (Intel/Apple Silicon), Windows and Linux.
 
 ## 🧪 Development
 
-### Quick Commands
-
 ```bash
-# Development with auto-reload
-pnpm run dev    # or: npm run dev
-
-# Build for production  
-pnpm run build  # or: npm run build
-
-# Type checking
-pnpm exec tsc --noEmit  # or: npx tsc --noEmit
-
-# Clean build artifacts
-pnpm run clean  # or: npm run clean
+pnpm run dev             # tsc --watch
+pnpm run build           # compile + copy data/ into dist/
+pnpm run clean           # remove dist/
+pnpm run lint            # eslint src
+pnpm test                # jest
+pnpm run test:coverage   # jest with coverage
+pnpm exec tsc --noEmit   # type check only
 ```
 
-### Testing Locally
+Run the server directly over stdio:
 
 ```bash
-# Test the MCP server directly
 node dist/index.js
-
-# Test with sample queries
-npx @kimsungwhee/apple-docs-mcp --test
 ```
 
 ## 🤝 Contributing
 
-Contributions are welcome! Here's how to get started:
-
-1. **Fork** the repository
-2. **Create** a feature branch: `git checkout -b feature/amazing-feature`
-3. **Commit** your changes: `git commit -m 'Add amazing feature'`
-4. **Push** to the branch: `git push origin feature/amazing-feature`
-5. **Open** a Pull Request
+Fork, branch, commit, open a PR against [owenob1/apple-docs-mcp](https://github.com/owenob1/apple-docs-mcp). Fixes that aren't fork-specific are better sent upstream to [kimsungwhee/apple-docs-mcp](https://github.com/kimsungwhee/apple-docs-mcp).
 
 ## 📄 License
 
-MIT License - see [LICENSE](LICENSE) for details.
+MIT — see [LICENSE](LICENSE). Original work © kimsungwhee; this fork retains the same license.
 
 ## ⚠️ Disclaimer
 
-This project is not affiliated with or endorsed by Apple Inc. It uses publicly available Apple Developer Documentation APIs for educational and development purposes.
+Not affiliated with or endorsed by Apple Inc. Uses publicly available Apple Developer Documentation endpoints for educational and development purposes.
 
 ---
 
 <div align="center">
 
-**Made with ❤️ for the Apple Developer Community**
-
-Search Apple Developer Documentation | iOS Development | macOS Development | Swift Programming | SwiftUI | UIKit | Xcode | WWDC Videos | Model Context Protocol | MCP Server
-
-[Report Issues](https://github.com/kimsungwhee/apple-docs-mcp/issues) • [Request Features](https://github.com/kimsungwhee/apple-docs-mcp/issues/new) • [Documentation](https://github.com/kimsungwhee/apple-docs-mcp)
+[Report Issues](https://github.com/owenob1/apple-docs-mcp/issues) • [Upstream project](https://github.com/kimsungwhee/apple-docs-mcp)
 
 </div>
