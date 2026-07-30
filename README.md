@@ -13,7 +13,7 @@ Translations of the upstream README (now out of date relative to this fork): [�
 | Change | Detail |
 |--------|--------|
 | **WWDC 2026 data** | All 138 WWDC26 sessions added — transcripts, code examples, topics, per-year index. Total is now 1,404 videos across 13 years. |
-| **Search rewritten** | `search_apple_docs` scraped Apple's search results page upstream, which stopped returning parseable HTML. It now calls Apple's internal JSON search API (`developer.apple.com/search/search_data.php`). `search-result-parser.ts` was deleted; `search-parser.ts` rewritten. |
+| **Search rewritten** | `search_apple_docs` scraped Apple's search results page upstream, which stopped returning parseable HTML. It now calls Apple's internal JSON search API (`SEARCH_API` in `src/utils/constants.ts` → `https://devintserv.msc.sbz.apple.com/api/v1/search`). `search-result-parser.ts` was deleted; `search-parser.ts` rewritten. |
 | **Regeneration script** | `scripts/generate-wwdc-data.ts` (`pnpm generate:wwdc`) refreshes bundled WWDC data for a given year or all years. |
 | **Tool annotations** | `title` and `readOnlyHint` on all 18 tool definitions so clients can reason about side effects. |
 
