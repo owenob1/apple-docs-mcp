@@ -1,0 +1,44 @@
+# Imported from .github/workflows by Overlane. Edit freely; jobs that stayed on GitHub Actions are not here.
+version: 1
+name: ci
+on:
+  push:
+    branches:
+      - main
+  pullRequest:
+    branches:
+      - main
+jobs:
+  type-check:
+    runsOn: standard
+    timeoutMinutes: 15
+    needs: []
+    cache:
+      keyFiles:
+        - pnpm-lock.yaml
+      paths:
+        - ~/.local/share/pnpm/store
+    secrets: []
+    env: {}
+    affectedTests: false
+    steps:
+      - name: pnpm/action-setup
+        run: corepack enable
+        test: false
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+        test: false
+      - name: Run TypeScript type checking
+        run: npx tsc --noEmit
+        test: false
+  security:
+    runsOn: standard
+    timeoutMinutes: 15
+    needs: []
+    secrets: []
+    env: {}
+    affectedTests: false
+    steps:
+      - name: Run security audit
+        run: pnpm audit --audit-level=high || true
+        test: false
