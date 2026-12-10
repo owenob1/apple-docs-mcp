@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "guard": {
+    "aiSignatures": "refuse"
+  },
+  "commands": {
+    "test": [
+      "pnpm run test",
+      "pnpm run test:ci"
+    ],
+    "install": "pnpm install",
+    "build": [
+      "pnpm run build"
+    ],
+    "lint": [
+      "pnpm run lint"
+    ],
+    "typecheck": [
+      "npx tsc --noEmit"
+    ]
+  }
+}
